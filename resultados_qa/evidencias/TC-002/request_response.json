@@ -1,0 +1,64 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "tc002_a",
+        "email": "tc002a@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 23,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "collection": "users",
+              "errors": [
+                {
+                  "path": "password",
+                  "message": "La contraseña debe tener entre 8 y 128 caracteres, con al menos una letra y un número"
+                }
+              ]
+            },
+            "message": "The following field is invalid: password"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "tc002_b",
+        "email": "tc002b@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 74,
+      "body": {
+        "doc": {
+          "id": 33,
+          "username": "tc002_b",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:49.587Z",
+          "createdAt": "2026-12-11T03:04:49.587Z",
+          "email": "tc002b@ludaria.test",
+          "collection": "users",
+          "sessions": []
+        },
+        "message": "Usuario successfully created."
+      }
+    }
+  }
+]

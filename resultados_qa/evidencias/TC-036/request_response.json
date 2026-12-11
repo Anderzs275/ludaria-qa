@@ -1,0 +1,66 @@
+[
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 101,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965459,
+        "token": "***",
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/news",
+      "body": {
+        "title": "Noticia falsa",
+        "category": "noticia"
+      }
+    },
+    "response": {
+      "status": 403,
+      "ms": 10,
+      "body": {
+        "errors": [
+          {
+            "message": "You are not allowed to perform this action."
+          }
+        ]
+      }
+    }
+  }
+]

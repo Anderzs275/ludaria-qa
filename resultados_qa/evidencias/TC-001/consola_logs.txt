@@ -1,0 +1,6 @@
+[2026-12-11T03:04:49.005Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:49.048Z] [consola log] [HMR] connected
+[2026-12-11T03:04:49.352Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:49.360Z] [consola log] [HMR] connected
+[2026-12-11T03:04:49.377Z] OBTENIDO: Registro web → HTTP 201, rol = lector; redirige a /perfil con sesión de "ANA_PEREZ"
+[2026-12-11T03:04:49.413Z] Captura guardada: captura.png

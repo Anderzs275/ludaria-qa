@@ -1,0 +1,126 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 28,
+      "body": {
+        "docs": [
+          {
+            "id": 34,
+            "title": "Guía de prueba — 3 pasos",
+            "slug": "guia-prueba-3-pasos",
+            "game": 25,
+            "summary": "Guía mínima para validar el cálculo de progreso.",
+            "author": null,
+            "featured": false,
+            "chapters": [
+              {
+                "id": "6b1b682f1f06c5c53da40eaf",
+                "title": "Único capítulo",
+                "steps": [
+                  {
+                    "id": "6b1b682f1f06c5c53da40eac",
+                    "title": "Paso 1",
+                    "description": "Instrucciones del paso 1.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40ead",
+                    "title": "Paso 2",
+                    "description": "Instrucciones del paso 2.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40eae",
+                    "title": "Paso 3",
+                    "description": "Instrucciones del paso 3.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  }
+                ]
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "guia de prueba — 3 pasos guia minima para validar el calculo de progreso.",
+            "updatedAt": "2026-12-11T03:04:15.384Z",
+            "createdAt": "2026-12-11T03:04:15.384Z",
+            "_status": "published"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress/toggle",
+      "body": {
+        "guide": 34,
+        "stepId": "6b1b682f1f06c5c53da40eac",
+        "completed": true
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 7,
+      "body": {
+        "message": "No autenticado"
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress",
+      "body": {
+        "guide": 34,
+        "completedSteps": []
+      }
+    },
+    "response": {
+      "status": 403,
+      "ms": 8,
+      "body": {
+        "errors": [
+          {
+            "message": "You are not allowed to perform this action."
+          }
+        ]
+      }
+    }
+  }
+]

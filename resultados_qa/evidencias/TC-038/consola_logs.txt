@@ -1,0 +1,3 @@
+[2026-12-11T03:04:51.148Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:51.176Z] carla POST /api/games → HTTP 400
+[2026-12-11T03:04:51.176Z] OBTENIDO: Slug duplicado en mayúsculas → HTTP 400 "El slug ya existe"

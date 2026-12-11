@@ -1,0 +1,258 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 23,
+      "body": {
+        "docs": [
+          {
+            "id": 34,
+            "title": "Guía de prueba — 3 pasos",
+            "slug": "guia-prueba-3-pasos",
+            "game": 25,
+            "summary": "Guía mínima para validar el cálculo de progreso.",
+            "author": null,
+            "featured": false,
+            "chapters": [
+              {
+                "id": "6b1b682f1f06c5c53da40eaf",
+                "title": "Único capítulo",
+                "steps": [
+                  {
+                    "id": "6b1b682f1f06c5c53da40eac",
+                    "title": "Paso 1",
+                    "description": "Instrucciones del paso 1.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40ead",
+                    "title": "Paso 2",
+                    "description": "Instrucciones del paso 2.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40eae",
+                    "title": "Paso 3",
+                    "description": "Instrucciones del paso 3.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  }
+                ]
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "guia de prueba — 3 pasos guia minima para validar el calculo de progreso.",
+            "updatedAt": "2026-12-11T03:04:15.384Z",
+            "createdAt": "2026-12-11T03:04:15.384Z",
+            "_status": "published"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 81,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965475,
+        "token": "***",
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            },
+            {
+              "id": "1b3c71aa-2235-439d-9d54-9831af9656fb",
+              "createdAt": "2026-12-11T03:04:24.522Z",
+              "expiresAt": "2026-12-11T05:04:24.522Z"
+            },
+            {
+              "id": "552ee895-d7b9-4e3c-8ae4-c245c55e5f1f",
+              "createdAt": "2026-12-11T03:04:25.842Z",
+              "expiresAt": "2026-12-11T05:04:25.842Z"
+            },
+            {
+              "id": "3ba2f558-cc38-4d25-9e8b-3f4f71b6c8aa",
+              "createdAt": "2026-12-11T03:04:35.093Z",
+              "expiresAt": "2026-12-11T05:04:35.093Z"
+            },
+            {
+              "id": "2d8db04e-7ca0-478c-8310-fd4fa73e611a",
+              "createdAt": "2026-12-11T03:04:35.704Z",
+              "expiresAt": "2026-12-11T05:04:35.704Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress/toggle",
+      "body": {
+        "guide": 34,
+        "stepId": "6b1b682f1f06c5c53da40eac",
+        "completed": false
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 21,
+      "body": {
+        "id": 5,
+        "completedSteps": [
+          "6b1b682f1f06c5c53da40ead",
+          "6b1b682f1f06c5c53da40eae"
+        ],
+        "done": 2,
+        "total": 3,
+        "percent": 66
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress/toggle",
+      "body": {
+        "guide": 34,
+        "stepId": "6b1b682f1f06c5c53da40ead",
+        "completed": false
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 20,
+      "body": {
+        "id": 5,
+        "completedSteps": [
+          "6b1b682f1f06c5c53da40eae"
+        ],
+        "done": 1,
+        "total": 3,
+        "percent": 33
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress/toggle",
+      "body": {
+        "guide": 34,
+        "stepId": "6b1b682f1f06c5c53da40eae",
+        "completed": false
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 21,
+      "body": {
+        "id": 5,
+        "completedSteps": [],
+        "done": 0,
+        "total": 3,
+        "percent": 0
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "GET",
+      "url": "/api/progress?where[guide][equals]=34&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 28,
+      "body": {
+        "docs": [
+          {
+            "id": 5,
+            "user": 27,
+            "guide": 34,
+            "completedSteps": [],
+            "updatedAt": "2026-12-11T03:04:36.381Z",
+            "createdAt": "2026-12-11T03:04:25.859Z"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  }
+]

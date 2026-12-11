@@ -1,0 +1,32 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "hacker_x",
+        "email": "hacker@ludaria.test",
+        "password": "***",
+        "role": "admin"
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 92,
+      "body": {
+        "doc": {
+          "id": 31,
+          "username": "hacker_x",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:23.361Z",
+          "createdAt": "2026-12-11T03:04:23.361Z",
+          "email": "hacker@ludaria.test",
+          "collection": "users",
+          "sessions": []
+        },
+        "message": "Usuario successfully created."
+      }
+    }
+  }
+]

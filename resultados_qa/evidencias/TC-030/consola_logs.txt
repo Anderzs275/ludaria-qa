@@ -1,0 +1,4 @@
+[2026-12-11T03:04:22.665Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:22.708Z] [consola log] [HMR] connected
+[2026-12-11T03:04:22.756Z] OBTENIDO: Guías listadas en la ficha: ["ELDEN RING: SHADOW OF THE ERDTREE — RECORRIDO COMPLETO AL 100%"]
+[2026-12-11T03:04:22.813Z] Captura guardada: captura.png

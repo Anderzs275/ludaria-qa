@@ -1,0 +1,7 @@
+[2026-12-11T03:04:24.337Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-200-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:24.427Z] diego POST /api/users/login → HTTP 200
+[2026-12-11T03:04:24.438Z] diego GET /api/users/me → HTTP 200
+[2026-12-11T03:04:24.526Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:24.535Z] ana GET /api/users/me → HTTP 200
+[2026-12-11T03:04:24.566Z] ana POST /api/progress → HTTP 201
+[2026-12-11T03:04:24.566Z] OBTENIDO: POST /api/progress con user=Diego (sesión de Ana) → HTTP 201; dueño guardado = Ana

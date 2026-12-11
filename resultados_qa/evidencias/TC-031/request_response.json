@@ -1,0 +1,536 @@
+[
+  {
+    "actor": "carla",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "admin.carla@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 85,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965491,
+        "token": "***",
+        "user": {
+          "id": 30,
+          "username": "carla_admin",
+          "role": "admin",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.332Z",
+          "email": "admin.carla@ludaria.test",
+          "sessions": [
+            {
+              "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+              "createdAt": "2026-12-11T03:04:17.530Z",
+              "expiresAt": "2026-12-11T05:04:17.530Z"
+            },
+            {
+              "id": "90d6f905-de4d-418b-aced-66bffa38a9b6",
+              "createdAt": "2026-12-11T03:04:17.755Z",
+              "expiresAt": "2026-12-11T05:04:17.755Z"
+            },
+            {
+              "id": "f2bc4723-7bca-4d33-bf5a-85b5d545072a",
+              "createdAt": "2026-12-11T03:04:17.936Z",
+              "expiresAt": "2026-12-11T05:04:17.936Z"
+            },
+            {
+              "id": "f56d1972-36ba-46c9-896f-33f1b72f2341",
+              "createdAt": "2026-12-11T03:04:20.293Z",
+              "expiresAt": "2026-12-11T05:04:20.293Z"
+            },
+            {
+              "id": "1f9a7b0a-8cd2-4a2e-a492-6443ae102b27",
+              "createdAt": "2026-12-11T03:04:20.978Z",
+              "expiresAt": "2026-12-11T05:04:20.978Z"
+            },
+            {
+              "id": "6e40690a-e705-4e68-b96a-bc4f7ba8b8ac",
+              "createdAt": "2026-12-11T03:04:21.084Z",
+              "expiresAt": "2026-12-11T05:04:21.084Z"
+            },
+            {
+              "id": "f86d0eb0-0c76-459a-9464-0e8c07ee72a6",
+              "createdAt": "2026-12-11T03:04:39.175Z",
+              "expiresAt": "2026-12-11T05:04:39.175Z"
+            },
+            {
+              "id": "a974bb7b-621a-4739-8d55-c3b252ce1aa4",
+              "createdAt": "2026-12-11T03:04:51.143Z",
+              "expiresAt": "2026-12-11T05:04:51.143Z"
+            },
+            {
+              "id": "c980fab4-c793-4a51-a14e-45b70e6661ef",
+              "createdAt": "2026-12-11T03:04:51.337Z",
+              "expiresAt": "2026-12-11T05:04:51.337Z"
+            },
+            {
+              "id": "05f10496-d8c9-4a01-80e8-48fc26a0cf3d",
+              "createdAt": "2026-12-11T03:04:51.986Z",
+              "expiresAt": "2026-12-11T05:04:51.986Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "GET",
+      "url": "/api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1"
+    },
+    "response": {
+      "status": 200,
+      "ms": 10,
+      "body": {
+        "docs": [
+          {
+            "id": 21,
+            "title": "Elden Ring: Shadow of the Erdtree",
+            "slug": "elden-ring-shadow-of-the-erdtree",
+            "cover": null,
+            "summary": "La expansión de Elden Ring lleva al Sinluz a la Tierra Sombría tras los pasos de Miquella.",
+            "developer": "FromSoftware",
+            "publisher": "Bandai Namco",
+            "releaseDate": "2024-06-21T00:00:00.000Z",
+            "platforms": [
+              "PS5",
+              "PC",
+              "Xbox Series X/S"
+            ],
+            "genres": [
+              "Action RPG",
+              "Soulslike",
+              "Mundo abierto"
+            ],
+            "difficulty": 8.9,
+            "hoursTo100": 45,
+            "trophies": [
+              {
+                "id": "6b1b682f1f06c5c53da40e9d",
+                "name": "Señor del Árbol Sombrío",
+                "description": "Derrota al Consorte Prometido Radahn.",
+                "type": "oro",
+                "rarity": 12.4
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9e",
+                "name": "Cazador de Fragmentos",
+                "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+                "type": "plata",
+                "rarity": 18.1
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9f",
+                "name": "El Santo Trina",
+                "description": "Escucha las palabras finales de Santa Trina.",
+                "type": "plata",
+                "rarity": 22.8
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "elden ring: shadow of the erdtree fromsoftware la expansion de elden ring lleva al sinluz a la tierra sombria tras los pasos de miquella.",
+            "updatedAt": "2026-12-11T03:04:15.338Z",
+            "createdAt": "2026-12-11T03:04:15.337Z",
+            "_status": "published"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 1,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/games/21",
+      "body": {
+        "difficulty": 10.1
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 16,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "id": 21,
+              "collection": "games",
+              "errors": [
+                {
+                  "label": "Dificultad (0–10)",
+                  "message": "10.1 is greater than the max allowed Value of 10.",
+                  "path": "difficulty"
+                }
+              ]
+            },
+            "message": "The following field is invalid: Dificultad (0–10)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/games/21",
+      "body": {
+        "difficulty": 10
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 25,
+      "body": {
+        "doc": {
+          "title": "Elden Ring: Shadow of the Erdtree",
+          "slug": "elden-ring-shadow-of-the-erdtree",
+          "cover": null,
+          "summary": "La expansión de Elden Ring lleva al Sinluz a la Tierra Sombría tras los pasos de Miquella.",
+          "developer": "FromSoftware",
+          "publisher": "Bandai Namco",
+          "releaseDate": "2024-06-21T00:00:00.000Z",
+          "platforms": [
+            "PS5",
+            "PC",
+            "Xbox Series X/S"
+          ],
+          "genres": [
+            "Action RPG",
+            "Soulslike",
+            "Mundo abierto"
+          ],
+          "difficulty": 10,
+          "hoursTo100": 45,
+          "trophies": [
+            {
+              "id": "6b1b682f1f06c5c53da40e9d",
+              "name": "Señor del Árbol Sombrío",
+              "description": "Derrota al Consorte Prometido Radahn.",
+              "type": "oro",
+              "rarity": 12.4
+            },
+            {
+              "id": "6b1b682f1f06c5c53da40e9e",
+              "name": "Cazador de Fragmentos",
+              "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+              "type": "plata",
+              "rarity": 18.1
+            },
+            {
+              "id": "6b1b682f1f06c5c53da40e9f",
+              "name": "El Santo Trina",
+              "description": "Escucha las palabras finales de Santa Trina.",
+              "type": "plata",
+              "rarity": 22.8
+            }
+          ],
+          "createdBy": null,
+          "updatedBy": {
+            "id": 30,
+            "username": "carla_admin",
+            "role": "admin",
+            "updatedAt": "2026-12-11T03:04:15.332Z",
+            "createdAt": "2026-12-11T03:04:15.332Z",
+            "email": "admin.carla@ludaria.test",
+            "sessions": [
+              {
+                "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+                "createdAt": "2026-12-11T03:04:17.530Z",
+                "expiresAt": "2026-12-11T05:04:17.530Z"
+              },
+              {
+                "id": "90d6f905-de4d-418b-aced-66bffa38a9b6",
+                "createdAt": "2026-12-11T03:04:17.755Z",
+                "expiresAt": "2026-12-11T05:04:17.755Z"
+              },
+              {
+                "id": "f2bc4723-7bca-4d33-bf5a-85b5d545072a",
+                "createdAt": "2026-12-11T03:04:17.936Z",
+                "expiresAt": "2026-12-11T05:04:17.936Z"
+              },
+              {
+                "id": "f56d1972-36ba-46c9-896f-33f1b72f2341",
+                "createdAt": "2026-12-11T03:04:20.293Z",
+                "expiresAt": "2026-12-11T05:04:20.293Z"
+              },
+              {
+                "id": "1f9a7b0a-8cd2-4a2e-a492-6443ae102b27",
+                "createdAt": "2026-12-11T03:04:20.978Z",
+                "expiresAt": "2026-12-11T05:04:20.978Z"
+              },
+              {
+                "id": "6e40690a-e705-4e68-b96a-bc4f7ba8b8ac",
+                "createdAt": "2026-12-11T03:04:21.084Z",
+                "expiresAt": "2026-12-11T05:04:21.084Z"
+              },
+              {
+                "id": "f86d0eb0-0c76-459a-9464-0e8c07ee72a6",
+                "createdAt": "2026-12-11T03:04:39.175Z",
+                "expiresAt": "2026-12-11T05:04:39.175Z"
+              },
+              {
+                "id": "a974bb7b-621a-4739-8d55-c3b252ce1aa4",
+                "createdAt": "2026-12-11T03:04:51.143Z",
+                "expiresAt": "2026-12-11T05:04:51.143Z"
+              },
+              {
+                "id": "c980fab4-c793-4a51-a14e-45b70e6661ef",
+                "createdAt": "2026-12-11T03:04:51.337Z",
+                "expiresAt": "2026-12-11T05:04:51.337Z"
+              },
+              {
+                "id": "05f10496-d8c9-4a01-80e8-48fc26a0cf3d",
+                "createdAt": "2026-12-11T03:04:51.986Z",
+                "expiresAt": "2026-12-11T05:04:51.986Z"
+              }
+            ],
+            "collection": "users"
+          },
+          "searchText": "elden ring: shadow of the erdtree fromsoftware la expansion de elden ring lleva al sinluz a la tierra sombria tras los pasos de miquella.",
+          "updatedAt": "2026-12-11T03:04:52.028Z",
+          "createdAt": "2026-12-11T03:04:15.337Z",
+          "_status": "published",
+          "id": 21
+        },
+        "message": "Updated successfully."
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/games/21",
+      "body": {
+        "trophies": [
+          {
+            "id": "6b1b682f1f06c5c53da40e9d",
+            "name": "Señor del Árbol Sombrío",
+            "description": "Derrota al Consorte Prometido Radahn.",
+            "type": "oro",
+            "rarity": 100.1
+          },
+          {
+            "id": "6b1b682f1f06c5c53da40e9e",
+            "name": "Cazador de Fragmentos",
+            "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+            "type": "plata",
+            "rarity": 18.1
+          },
+          {
+            "id": "6b1b682f1f06c5c53da40e9f",
+            "name": "El Santo Trina",
+            "description": "Escucha las palabras finales de Santa Trina.",
+            "type": "plata",
+            "rarity": 22.8
+          }
+        ]
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 15,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "id": 21,
+              "collection": "games",
+              "errors": [
+                {
+                  "label": "Trofeos 1 > Rareza (%)",
+                  "message": "100.1 is greater than the max allowed Value of 100.",
+                  "path": "trophies.0.rarity"
+                }
+              ]
+            },
+            "message": "The following field is invalid: Trofeos 1 > Rareza (%)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/games/21",
+      "body": {
+        "hoursTo100": 0
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 14,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "id": 21,
+              "collection": "games",
+              "errors": [
+                {
+                  "label": "Horas al 100 %",
+                  "message": "Las horas deben ser mayores que 0",
+                  "path": "hoursTo100"
+                }
+              ]
+            },
+            "message": "The following field is invalid: Horas al 100 %"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/games/21",
+      "body": {
+        "difficulty": 8.9
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 28,
+      "body": {
+        "doc": {
+          "title": "Elden Ring: Shadow of the Erdtree",
+          "slug": "elden-ring-shadow-of-the-erdtree",
+          "cover": null,
+          "summary": "La expansión de Elden Ring lleva al Sinluz a la Tierra Sombría tras los pasos de Miquella.",
+          "developer": "FromSoftware",
+          "publisher": "Bandai Namco",
+          "releaseDate": "2024-06-21T00:00:00.000Z",
+          "platforms": [
+            "PS5",
+            "PC",
+            "Xbox Series X/S"
+          ],
+          "genres": [
+            "Action RPG",
+            "Soulslike",
+            "Mundo abierto"
+          ],
+          "difficulty": 8.9,
+          "hoursTo100": 45,
+          "trophies": [
+            {
+              "id": "6b1b682f1f06c5c53da40e9d",
+              "name": "Señor del Árbol Sombrío",
+              "description": "Derrota al Consorte Prometido Radahn.",
+              "type": "oro",
+              "rarity": 12.4
+            },
+            {
+              "id": "6b1b682f1f06c5c53da40e9e",
+              "name": "Cazador de Fragmentos",
+              "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+              "type": "plata",
+              "rarity": 18.1
+            },
+            {
+              "id": "6b1b682f1f06c5c53da40e9f",
+              "name": "El Santo Trina",
+              "description": "Escucha las palabras finales de Santa Trina.",
+              "type": "plata",
+              "rarity": 22.8
+            }
+          ],
+          "createdBy": null,
+          "updatedBy": {
+            "id": 30,
+            "username": "carla_admin",
+            "role": "admin",
+            "updatedAt": "2026-12-11T03:04:15.332Z",
+            "createdAt": "2026-12-11T03:04:15.332Z",
+            "email": "admin.carla@ludaria.test",
+            "sessions": [
+              {
+                "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+                "createdAt": "2026-12-11T03:04:17.530Z",
+                "expiresAt": "2026-12-11T05:04:17.530Z"
+              },
+              {
+                "id": "90d6f905-de4d-418b-aced-66bffa38a9b6",
+                "createdAt": "2026-12-11T03:04:17.755Z",
+                "expiresAt": "2026-12-11T05:04:17.755Z"
+              },
+              {
+                "id": "f2bc4723-7bca-4d33-bf5a-85b5d545072a",
+                "createdAt": "2026-12-11T03:04:17.936Z",
+                "expiresAt": "2026-12-11T05:04:17.936Z"
+              },
+              {
+                "id": "f56d1972-36ba-46c9-896f-33f1b72f2341",
+                "createdAt": "2026-12-11T03:04:20.293Z",
+                "expiresAt": "2026-12-11T05:04:20.293Z"
+              },
+              {
+                "id": "1f9a7b0a-8cd2-4a2e-a492-6443ae102b27",
+                "createdAt": "2026-12-11T03:04:20.978Z",
+                "expiresAt": "2026-12-11T05:04:20.978Z"
+              },
+              {
+                "id": "6e40690a-e705-4e68-b96a-bc4f7ba8b8ac",
+                "createdAt": "2026-12-11T03:04:21.084Z",
+                "expiresAt": "2026-12-11T05:04:21.084Z"
+              },
+              {
+                "id": "f86d0eb0-0c76-459a-9464-0e8c07ee72a6",
+                "createdAt": "2026-12-11T03:04:39.175Z",
+                "expiresAt": "2026-12-11T05:04:39.175Z"
+              },
+              {
+                "id": "a974bb7b-621a-4739-8d55-c3b252ce1aa4",
+                "createdAt": "2026-12-11T03:04:51.143Z",
+                "expiresAt": "2026-12-11T05:04:51.143Z"
+              },
+              {
+                "id": "c980fab4-c793-4a51-a14e-45b70e6661ef",
+                "createdAt": "2026-12-11T03:04:51.337Z",
+                "expiresAt": "2026-12-11T05:04:51.337Z"
+              },
+              {
+                "id": "05f10496-d8c9-4a01-80e8-48fc26a0cf3d",
+                "createdAt": "2026-12-11T03:04:51.986Z",
+                "expiresAt": "2026-12-11T05:04:51.986Z"
+              }
+            ],
+            "collection": "users"
+          },
+          "searchText": "elden ring: shadow of the erdtree fromsoftware la expansion de elden ring lleva al sinluz a la tierra sombria tras los pasos de miquella.",
+          "updatedAt": "2026-12-11T03:04:52.087Z",
+          "createdAt": "2026-12-11T03:04:15.337Z",
+          "_status": "published",
+          "id": 21
+        },
+        "message": "Updated successfully."
+      }
+    }
+  }
+]

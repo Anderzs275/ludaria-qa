@@ -1,0 +1,8 @@
+[2026-12-11T03:04:17.760Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:17.772Z] carla GET /api/guides?where[slug][equals]=guia-de-prueba-editor&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:17.857Z] bruno POST /api/users/login → HTTP 200
+[2026-12-11T03:04:17.867Z] bruno PATCH /api/guides/41 → HTTP 403
+[2026-12-11T03:04:17.867Z] OBTENIDO: PATCH _status=published (editor) → HTTP 403
+[2026-12-11T03:04:17.942Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:17.954Z] carla GET /api/guides/41?draft=true&depth=0 → HTTP 200
+[2026-12-11T03:04:17.954Z] OBTENIDO: Estado de la guía después del intento: draft

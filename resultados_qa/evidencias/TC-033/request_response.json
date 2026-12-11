@@ -1,0 +1,288 @@
+[
+  {
+    "actor": "bruno",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "editor.bruno@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 157,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965457,
+        "token": "***",
+        "user": {
+          "id": 29,
+          "username": "bruno_editor",
+          "role": "editor",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.267Z",
+          "email": "editor.bruno@ludaria.test",
+          "sessions": [
+            {
+              "id": "819f2a44-ff3a-4742-bd10-dbc0e9e3624c",
+              "createdAt": "2026-12-11T03:04:17.447Z",
+              "expiresAt": "2026-12-11T05:04:17.447Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "admin.carla@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 79,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965457,
+        "token": "***",
+        "user": {
+          "id": 30,
+          "username": "carla_admin",
+          "role": "admin",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.332Z",
+          "email": "admin.carla@ludaria.test",
+          "sessions": [
+            {
+              "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+              "createdAt": "2026-12-11T03:04:17.530Z",
+              "expiresAt": "2026-12-11T05:04:17.530Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "GET",
+      "url": "/api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1"
+    },
+    "response": {
+      "status": 200,
+      "ms": 14,
+      "body": {
+        "docs": [
+          {
+            "id": 21,
+            "title": "Elden Ring: Shadow of the Erdtree",
+            "slug": "elden-ring-shadow-of-the-erdtree",
+            "cover": null,
+            "summary": "La expansión de Elden Ring lleva al Sinluz a la Tierra Sombría tras los pasos de Miquella.",
+            "developer": "FromSoftware",
+            "publisher": "Bandai Namco",
+            "releaseDate": "2024-06-21T00:00:00.000Z",
+            "platforms": [
+              "PS5",
+              "PC",
+              "Xbox Series X/S"
+            ],
+            "genres": [
+              "Action RPG",
+              "Soulslike",
+              "Mundo abierto"
+            ],
+            "difficulty": 8.9,
+            "hoursTo100": 45,
+            "trophies": [
+              {
+                "id": "6b1b682f1f06c5c53da40e9d",
+                "name": "Señor del Árbol Sombrío",
+                "description": "Derrota al Consorte Prometido Radahn.",
+                "type": "oro",
+                "rarity": 12.4
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9e",
+                "name": "Cazador de Fragmentos",
+                "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+                "type": "plata",
+                "rarity": 18.1
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9f",
+                "name": "El Santo Trina",
+                "description": "Escucha las palabras finales de Santa Trina.",
+                "type": "plata",
+                "rarity": 22.8
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "elden ring: shadow of the erdtree fromsoftware la expansion de elden ring lleva al sinluz a la tierra sombria tras los pasos de miquella.",
+            "updatedAt": "2026-12-11T03:04:15.338Z",
+            "createdAt": "2026-12-11T03:04:15.337Z",
+            "_status": "published"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 1,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "bruno",
+    "request": {
+      "method": "POST",
+      "url": "/api/guides",
+      "body": {
+        "title": "Guía de prueba editor",
+        "game": 21
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 26,
+      "body": {
+        "doc": {
+          "id": 41,
+          "title": "Guía de prueba editor",
+          "slug": "guia-de-prueba-editor",
+          "game": {
+            "id": 21,
+            "title": "Elden Ring: Shadow of the Erdtree",
+            "slug": "elden-ring-shadow-of-the-erdtree",
+            "cover": null,
+            "summary": "La expansión de Elden Ring lleva al Sinluz a la Tierra Sombría tras los pasos de Miquella.",
+            "developer": "FromSoftware",
+            "publisher": "Bandai Namco",
+            "releaseDate": "2024-06-21T00:00:00.000Z",
+            "platforms": [
+              "PS5",
+              "PC",
+              "Xbox Series X/S"
+            ],
+            "genres": [
+              "Action RPG",
+              "Soulslike",
+              "Mundo abierto"
+            ],
+            "difficulty": 8.9,
+            "hoursTo100": 45,
+            "trophies": [
+              {
+                "id": "6b1b682f1f06c5c53da40e9d",
+                "name": "Señor del Árbol Sombrío",
+                "description": "Derrota al Consorte Prometido Radahn.",
+                "type": "oro",
+                "rarity": 12.4
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9e",
+                "name": "Cazador de Fragmentos",
+                "description": "Consume los 50 fragmentos del Árbol Sombrío.",
+                "type": "plata",
+                "rarity": 18.1
+              },
+              {
+                "id": "6b1b682f1f06c5c53da40e9f",
+                "name": "El Santo Trina",
+                "description": "Escucha las palabras finales de Santa Trina.",
+                "type": "plata",
+                "rarity": 22.8
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "elden ring: shadow of the erdtree fromsoftware la expansion de elden ring lleva al sinluz a la tierra sombria tras los pasos de miquella.",
+            "updatedAt": "2026-12-11T03:04:15.338Z",
+            "createdAt": "2026-12-11T03:04:15.337Z",
+            "_status": "published"
+          },
+          "summary": null,
+          "author": null,
+          "featured": false,
+          "chapters": [],
+          "createdBy": {
+            "id": 29,
+            "username": "bruno_editor",
+            "role": "editor",
+            "updatedAt": "2026-12-11T03:04:15.267Z",
+            "createdAt": "2026-12-11T03:04:15.267Z",
+            "email": "editor.bruno@ludaria.test",
+            "sessions": [
+              {
+                "id": "819f2a44-ff3a-4742-bd10-dbc0e9e3624c",
+                "createdAt": "2026-12-11T03:04:17.447Z",
+                "expiresAt": "2026-12-11T05:04:17.447Z"
+              }
+            ],
+            "collection": "users"
+          },
+          "updatedBy": {
+            "id": 29,
+            "username": "bruno_editor",
+            "role": "editor",
+            "updatedAt": "2026-12-11T03:04:15.267Z",
+            "createdAt": "2026-12-11T03:04:15.267Z",
+            "email": "editor.bruno@ludaria.test",
+            "sessions": [
+              {
+                "id": "819f2a44-ff3a-4742-bd10-dbc0e9e3624c",
+                "createdAt": "2026-12-11T03:04:17.447Z",
+                "expiresAt": "2026-12-11T05:04:17.447Z"
+              }
+            ],
+            "collection": "users"
+          },
+          "searchText": "guia de prueba editor",
+          "updatedAt": "2026-12-11T03:04:17.562Z",
+          "createdAt": "2026-12-11T03:04:17.561Z",
+          "_status": "draft"
+        },
+        "message": "Guía successfully created."
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-de-prueba-editor"
+    },
+    "response": {
+      "status": 200,
+      "ms": 20,
+      "body": {
+        "docs": [],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 0,
+        "totalPages": 1
+      }
+    }
+  }
+]

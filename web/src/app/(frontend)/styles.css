@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+/* Sistema de diseño "Editorial Obsidian" (design/stitch/editorial_obsidian/DESIGN.md) */
+@theme {
+  --color-canvas: #080a0d;
+  --color-surface: #0f1319;
+  --color-raised: #141a22;
+  --color-line: #1f2834;
+  --color-cyan: #1ed5f2;
+  --color-cyan-hover: #17b4cd;
+  --color-gold: #f0b429;
+  --color-hazard: #ff5a52;
+  --color-ink: #e6edf3;
+  --color-muted: #8b949e;
+  --color-faint: #484f58;
+
+  --font-display: var(--font-barlow-condensed), 'Barlow Condensed', sans-serif;
+  --font-body: var(--font-barlow), 'Barlow', sans-serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .kicker {
+    @apply font-display text-[13px] font-bold uppercase tracking-[0.06em] text-cyan;
+  }
+  .card {
+    @apply rounded-[10px] border border-line bg-surface transition-colors;
+  }
+  .card-link:hover {
+    @apply border-cyan;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[6px] px-4 py-2 font-display text-[13px] font-bold uppercase tracking-[0.06em] transition-colors;
+  }
+  .btn-primary {
+    @apply bg-cyan text-canvas hover:bg-cyan-hover;
+  }
+  .btn-secondary {
+    @apply border border-line bg-raised text-ink hover:border-cyan;
+  }
+  .tag {
+    @apply inline-flex items-center gap-1 rounded-[6px] border border-line bg-raised px-2 py-0.5 font-mono text-[12px] text-muted;
+  }
+  .badge-gold {
+    @apply inline-flex items-center gap-1 rounded-[6px] border border-gold bg-raised px-2 py-0.5 font-display text-[13px] font-bold uppercase tracking-[0.06em] text-gold;
+  }
+  .badge-hazard {
+    @apply inline-flex items-center gap-1 rounded-[6px] border border-hazard bg-hazard/10 px-2 py-0.5 font-display text-[13px] font-bold uppercase tracking-[0.06em] text-hazard;
+  }
+  .input {
+    @apply w-full rounded-[6px] border border-line bg-surface px-3 py-2 text-ink placeholder:text-faint focus:border-cyan focus:outline-none;
+  }
+  .label {
+    @apply mb-1 block font-display text-[13px] font-bold uppercase tracking-[0.06em] text-muted;
+  }
+  .track {
+    @apply h-1 w-full overflow-hidden rounded-[2px] bg-raised;
+  }
+  .track > span {
+    @apply block h-full bg-cyan transition-all;
+  }
+}

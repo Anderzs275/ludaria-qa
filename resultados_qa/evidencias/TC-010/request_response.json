@@ -1,0 +1,46 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 100,
+      "body": {
+        "errors": [
+          {
+            "message": "The email or password provided is incorrect."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "noexiste@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 9,
+      "body": {
+        "errors": [
+          {
+            "message": "The email or password provided is incorrect."
+          }
+        ]
+      }
+    }
+  }
+]

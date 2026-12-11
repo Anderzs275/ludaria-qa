@@ -1,0 +1,128 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "ab",
+        "email": "tc008_0@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 12,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "collection": "users",
+              "errors": [
+                {
+                  "label": "Nombre de usuario",
+                  "message": "El usuario debe tener de 3 a 20 caracteres: letras, números o _",
+                  "path": "username"
+                }
+              ]
+            },
+            "message": "The following field is invalid: Nombre de usuario"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "abc",
+        "email": "tc008_1@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 72,
+      "body": {
+        "doc": {
+          "id": 36,
+          "username": "abc",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:50.891Z",
+          "createdAt": "2026-12-11T03:04:50.891Z",
+          "email": "tc008_1@ludaria.test",
+          "collection": "users",
+          "sessions": []
+        },
+        "message": "Usuario successfully created."
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "aaaaaaaaaaaaaaaaaaaa",
+        "email": "tc008_2@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 74,
+      "body": {
+        "doc": {
+          "id": 37,
+          "username": "aaaaaaaaaaaaaaaaaaaa",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:50.966Z",
+          "createdAt": "2026-12-11T03:04:50.965Z",
+          "email": "tc008_2@ludaria.test",
+          "collection": "users",
+          "sessions": []
+        },
+        "message": "Usuario successfully created."
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "bbbbbbbbbbbbbbbbbbbbb",
+        "email": "tc008_3@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 9,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "collection": "users",
+              "errors": [
+                {
+                  "label": "Nombre de usuario",
+                  "message": "El usuario debe tener de 3 a 20 caracteres: letras, números o _",
+                  "path": "username"
+                }
+              ]
+            },
+            "message": "The following field is invalid: Nombre de usuario"
+          }
+        ]
+      }
+    }
+  }
+]

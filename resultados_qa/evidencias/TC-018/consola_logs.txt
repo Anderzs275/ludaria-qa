@@ -1,0 +1,9 @@
+[2026-12-11T03:04:21.725Z] [consola error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-11T03:04:21.781Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:21.835Z] [consola log] [HMR] connected
+[2026-12-11T03:04:21.842Z] OBTENIDO: Web /guias/black-myth-wukong-100 → HTTP 404
+[2026-12-11T03:04:21.931Z] Captura guardada: captura.png
+[2026-12-11T03:04:21.951Z] anonimo GET /api/guides?where[slug][equals]=black-myth-wukong-100 → HTTP 200
+[2026-12-11T03:04:21.960Z] anonimo GET /api/guides?where[slug][equals]=black-myth-wukong-100&draft=true → HTTP 200
+[2026-12-11T03:04:21.984Z] anonimo GET /api/guides?draft=true&limit=100&depth=0 → HTTP 200
+[2026-12-11T03:04:21.984Z] OBTENIDO: API slug → totalDocs 0; con draft=true → 0; borradores en listado draft=true: []

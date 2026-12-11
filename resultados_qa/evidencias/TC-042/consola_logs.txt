@@ -1,0 +1,10 @@
+[2026-12-11T03:04:45.218Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:45.259Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.375Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:45.384Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.460Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:45.468Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.547Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:45.556Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.596Z] Captura guardada: captura.png
+[2026-12-11T03:04:45.596Z] OBTENIDO: {"1":"aviso=true, término mostrado de 1 caracteres","2":"aviso=false, término mostrado de 2 caracteres","100":"aviso=false, término mostrado de 100 caracteres","101":"aviso=false, término mostrado de 100 caracteres"}

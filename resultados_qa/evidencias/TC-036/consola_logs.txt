@@ -1,0 +1,18 @@
+[2026-12-11T03:04:18.198Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:18.238Z] [consola log] [HMR] connected
+[2026-12-11T03:04:18.524Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:18.531Z] [consola log] [HMR] connected
+[2026-12-11T03:04:18.734Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:18.749Z] [consola log] [HMR] connected
+[2026-12-11T03:04:19.378Z] Captura guardada: admin_como_lector.png
+[2026-12-11T03:04:19.378Z] OBTENIDO: /admin como lector muestra: "Unauthorized, this user does not have access to the admin panel. You are not allowed to access this page. Log out"
+[2026-12-11T03:04:19.479Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:19.489Z] ana POST /api/news → HTTP 403
+[2026-12-11T03:04:19.489Z] OBTENIDO: POST /api/news (lector) → HTTP 403
+[2026-12-11T03:04:19.510Z] Captura guardada: captura_fallo.png
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toContain(expected) // indexOf
+
+Expected substring: "No tienes acceso"
+Received string:    "Unauthorized, this user does not have access to the admin panel. You are not allowed to access this page. Log out"

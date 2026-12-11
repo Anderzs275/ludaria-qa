@@ -1,0 +1,6 @@
+[2026-12-11T03:04:38.588Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:38.631Z] [consola log] [HMR] connected
+[2026-12-11T03:04:38.907Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:38.918Z] [consola log] [HMR] connected
+[2026-12-11T03:04:38.944Z] OBTENIDO: Guía vacía: 0% (0/0 pasos)
+[2026-12-11T03:04:38.966Z] Captura guardada: captura.png

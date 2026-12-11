@@ -1,0 +1,2 @@
+[2026-12-11T03:04:23.367Z] anonimo POST /api/users → HTTP 201
+[2026-12-11T03:04:23.367Z] OBTENIDO: POST /api/users con role=admin → HTTP 201, rol guardado = lector

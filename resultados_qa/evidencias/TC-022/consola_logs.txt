@@ -1,0 +1,795 @@
+[2026-12-11T03:04:25.752Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:25.769Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-200-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:25.848Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:25.872Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:25.893Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:25.913Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:25.913Z] OBTENIDO: Guía 3 pasos: 0/1/2/3 completados → 0 %, 33 %, 66 %, 100 %
+[2026-12-11T03:04:34.755Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:34.755Z] OBTENIDO: Guía 200 pasos con 199 completados → API 99 %
+[2026-12-11T03:04:34.891Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:34.932Z] [consola log] [HMR] connected
+[2026-12-11T03:04:35.391Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:35.408Z] [consola log] [HMR] connected
+[2026-12-11T03:04:35.435Z] OBTENIDO: Guía 200 pasos en la web → 99%
+[2026-12-11T03:04:35.458Z] [consola error] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/guias/gui..." tree={[...]} params={{slug:"guia..."}} renderTree={{...}} ...>
+          <SegmentViewNode type="page" pagePath="(frontend)...">
+            <SegmentTrieNode>
+            <GuidePage>
+              <GuideProgress guideId={35} slug="guia-prueb..." loggedIn={true} allStepIds={[...]} initial={[...]}>
+                <nav>
+                <header>
+                <div className="grid gap-8...">
+                  <aside>
+                  <section className="space-y-8">
+                    <div>
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={true}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    ...
+          ...
+        ...
+
+[2026-12-11T03:04:35.494Z] Captura guardada: guia_200_199.png

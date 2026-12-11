@@ -1,0 +1,215 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-prueba-200-pasos&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 40,
+      "body": "{\"docs\":[{\"id\":35,\"title\":\"Guía de prueba — 200 pasos\",\"slug\":\"guia-prueba-200-pasos\",\"game\":25,\"summary\":\"Guía grande para validar redondeo y rendimiento.\",\"author\":null,\"featured\":false,\"chapters\":[{\"id\":\"6b1b682f1f06c5c53da40ee2\",\"title\":\"Bloque 1\",\"steps\":[{\"id\":\"6b1b682f1f06c5c53da40eb0\",\"title\":\"Tarea 1. 1\",\"description\":\"Instrucciones del tarea 1. 1.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb1\",\"title\":\"Tarea 1. 2\",\"description\":\"Instrucciones del tarea 1. 2.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb2\",\"title\":\"Tarea 1. 3\",\"description\":\"Instrucciones del tarea 1. 3.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb3\",\"title\":\"Tarea 1. 4\",\"description\":\"Instrucciones del tarea 1. 4.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb4\",\"title\":\"Tarea 1. 5\",\"description\":\"Instrucciones del tarea 1. 5.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb5\",\"title\":\"Tarea 1. 6\",\"description\":\"Instrucciones del tarea 1. 6.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb6\",\"title\":\"Tarea 1. 7\",\"description\":\"Instrucciones del tarea 1. 7.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb7\",\"title\":\"Tarea 1. 8\",\"description\":\"Instrucciones del tarea 1. 8.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb8\",\"title\":\"Tarea 1. 9\",\"description\":\"Instrucciones del tarea 1. 9.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb9\",\"title\":\"Tarea 1. 10\",\"description\":\"Instrucciones del tarea 1. 10.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eba\",\"title\":\"Tarea 1. 11\",\"description\":\"Instrucciones del tarea 1. 11.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebb\",\"title\":\"Tarea 1. 12\",\"description\":\"Instrucciones del tarea 1. 12.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebc\",\"title\":\"Tarea 1. 13\",\"description\":\"Instrucciones del tarea 1. 13.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebd\",\"title\":\"Tarea 1. 14\",\"description\":\"Instrucciones del tarea 1. 14.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebe\",\"title\":\"Tarea 1. 15\",\"description\":\"Instrucciones del tarea 1. 15.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebf\",\"title\":\"Tarea 1. 16\",\"description\":\"Instrucciones del tarea 1. 16.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ec0\",\"title\":\"Tarea 1. 17\",\"description\":\"Instrucciones del tarea 1. 17.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerTyp… [truncado]"
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.diego@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 89,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965464,
+        "token": "***",
+        "user": {
+          "id": 28,
+          "username": "diego_lector",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.204Z",
+          "email": "lector.diego@ludaria.test",
+          "sessions": [
+            {
+              "id": "1f17964b-6ae0-4378-a69a-2de0ed3b2227",
+              "createdAt": "2026-12-11T03:04:23.555Z",
+              "expiresAt": "2026-12-11T05:04:23.555Z"
+            },
+            {
+              "id": "ca08a407-a953-4fdd-a006-6a441cf6c555",
+              "createdAt": "2026-12-11T03:04:24.422Z",
+              "expiresAt": "2026-12-11T05:04:24.422Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "GET",
+      "url": "/api/users/me"
+    },
+    "response": {
+      "status": 200,
+      "ms": 11,
+      "body": {
+        "user": {
+          "id": 28,
+          "username": "diego_lector",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:15.204Z",
+          "createdAt": "2026-12-11T03:04:15.204Z",
+          "email": "lector.diego@ludaria.test",
+          "sessions": [
+            {
+              "id": "1f17964b-6ae0-4378-a69a-2de0ed3b2227",
+              "createdAt": "2026-12-11T03:04:23.555Z",
+              "expiresAt": "2026-12-11T05:04:23.555Z"
+            },
+            {
+              "id": "ca08a407-a953-4fdd-a006-6a441cf6c555",
+              "createdAt": "2026-12-11T03:04:24.422Z",
+              "expiresAt": "2026-12-11T05:04:24.422Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        },
+        "collection": "users",
+        "strategy": "local-jwt",
+        "exp": 1796965464,
+        "token": "***",
+        "message": "Account"
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 88,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965464,
+        "token": "***",
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            },
+            {
+              "id": "1b3c71aa-2235-439d-9d54-9831af9656fb",
+              "createdAt": "2026-12-11T03:04:24.522Z",
+              "expiresAt": "2026-12-11T05:04:24.522Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "GET",
+      "url": "/api/users/me"
+    },
+    "response": {
+      "status": 200,
+      "ms": 9,
+      "body": {
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:15.141Z",
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            },
+            {
+              "id": "1b3c71aa-2235-439d-9d54-9831af9656fb",
+              "createdAt": "2026-12-11T03:04:24.522Z",
+              "expiresAt": "2026-12-11T05:04:24.522Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        },
+        "collection": "users",
+        "strategy": "local-jwt",
+        "exp": 1796965464,
+        "token": "***",
+        "message": "Account"
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress",
+      "body": {
+        "user": 28,
+        "guide": 35,
+        "completedSteps": []
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 31,
+      "body": "{\"doc\":{\"id\":4,\"user\":{\"id\":27,\"username\":\"ana_lectora\",\"role\":\"lector\",\"updatedAt\":\"2026-12-11T03:04:15.141Z\",\"createdAt\":\"2026-12-11T03:04:15.140Z\",\"email\":\"lector.ana@ludaria.test\",\"sessions\":[{\"id\":\"3a3675f3-eb85-4737-b2ce-0b43c9771353\",\"createdAt\":\"2026-12-11T03:04:18.389Z\",\"expiresAt\":\"2026-12-11T05:04:18.389Z\"},{\"id\":\"5bd06ccf-64c3-440b-928a-b39ba68b970f\",\"createdAt\":\"2026-12-11T03:04:19.470Z\",\"expiresAt\":\"2026-12-11T05:04:19.470Z\"},{\"id\":\"22395de1-8d14-480b-8c0f-193cb3930be6\",\"createdAt\":\"2026-12-11T03:04:23.661Z\",\"expiresAt\":\"2026-12-11T05:04:23.661Z\"},{\"id\":\"1b3c71aa-2235-439d-9d54-9831af9656fb\",\"createdAt\":\"2026-12-11T03:04:24.522Z\",\"expiresAt\":\"2026-12-11T05:04:24.522Z\"}],\"collection\":\"users\"},\"guide\":{\"id\":35,\"title\":\"Guía de prueba — 200 pasos\",\"slug\":\"guia-prueba-200-pasos\",\"game\":{\"id\":25,\"title\":\"Juego de Prueba QA\",\"slug\":\"juego-de-prueba-qa\",\"cover\":null,\"summary\":\"Juego ficticio para validar el cálculo del progreso.\",\"developer\":\"Ludaria QA\",\"publisher\":null,\"releaseDate\":null,\"platforms\":[\"PC\"],\"genres\":[\"Prueba\"],\"difficulty\":1,\"hoursTo100\":1,\"trophies\":[],\"createdBy\":null,\"updatedBy\":null,\"searchText\":\"juego de prueba qa ludaria qa juego ficticio para validar el calculo del progreso.\",\"updatedAt\":\"2026-12-11T03:04:15.367Z\",\"createdAt\":\"2026-12-11T03:04:15.367Z\",\"_status\":\"published\"},\"summary\":\"Guía grande para validar redondeo y rendimiento.\",\"author\":null,\"featured\":false,\"chapters\":[{\"id\":\"6b1b682f1f06c5c53da40ee2\",\"title\":\"Bloque 1\",\"steps\":[{\"id\":\"6b1b682f1f06c5c53da40eb0\",\"title\":\"Tarea 1. 1\",\"description\":\"Instrucciones del tarea 1. 1.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb1\",\"title\":\"Tarea 1. 2\",\"description\":\"Instrucciones del tarea 1. 2.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb2\",\"title\":\"Tarea 1. 3\",\"description\":\"Instrucciones del tarea 1. 3.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb3\",\"title\":\"Tarea 1. 4\",\"description\":\"Instrucciones del tarea 1. 4.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb4\",\"title\":\"Tarea 1. 5\",\"description\":\"Instrucciones del tarea 1. 5.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb5\",\"title\":\"Tarea 1. 6\",\"description\":\"Instrucciones del tarea 1. 6.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb6\",\"title\":\"Tarea 1. 7\",\"description\":\"Instrucciones del tarea 1. 7.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb7\",\"title\":\"Tarea 1. 8\",\"description\":\"Instrucciones del tarea 1. 8.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb8\",\"title\":\"Tarea 1. 9\",\"description\":\"Instrucciones del tarea 1. 9.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb9\",\"title\":\"Tarea 1. 10\",\"description\":\"Instrucciones del tarea 1. 10.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eba\",\"title\":\"Tarea 1. 11\",\"description\":\"Instrucciones del tarea 1. 11.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40ebb\",\"title\":\"Tarea 1. 12\",\"descr… [truncado]"
+    }
+  }
+]

@@ -1,0 +1,6 @@
+[2026-12-11T03:04:48.712Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:48.736Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:48.755Z] ana POST /api/users/logout → HTTP 200
+[2026-12-11T03:04:48.762Z] ana GET /api/users/me → HTTP 200
+[2026-12-11T03:04:48.770Z] ana POST /api/progress/toggle → HTTP 401
+[2026-12-11T03:04:48.770Z] OBTENIDO: Logout → HTTP 200; /me → user = null; toggle → HTTP 401

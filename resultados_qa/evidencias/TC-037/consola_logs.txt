@@ -1,0 +1,13 @@
+[2026-12-11T03:04:20.192Z] bruno POST /api/users/login → HTTP 200
+[2026-12-11T03:04:20.205Z] bruno GET /api/users/me → HTTP 200
+[2026-12-11T03:04:20.223Z] bruno PATCH /api/users/29 → HTTP 200
+[2026-12-11T03:04:20.223Z] OBTENIDO: PATCH role=admin (editor sobre sí mismo) → HTTP 200
+[2026-12-11T03:04:20.298Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:20.307Z] carla GET /api/users/29 → HTTP 200
+[2026-12-11T03:04:20.307Z] OBTENIDO: Rol de Bruno después del intento: editor
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 403
+Received: 200

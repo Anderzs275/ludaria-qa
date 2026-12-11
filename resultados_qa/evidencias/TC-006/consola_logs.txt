@@ -1,0 +1,2 @@
+[2026-12-11T03:04:50.723Z] anonimo POST /api/users → HTTP 201
+[2026-12-11T03:04:50.723Z] OBTENIDO: HTTP 201; correo guardado = "luis.gomez@ludaria.test"

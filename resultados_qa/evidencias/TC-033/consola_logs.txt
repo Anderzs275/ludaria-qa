@@ -1,0 +1,7 @@
+[2026-12-11T03:04:17.456Z] bruno POST /api/users/login → HTTP 200
+[2026-12-11T03:04:17.535Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:17.549Z] carla GET /api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:17.575Z] bruno POST /api/guides → HTTP 201
+[2026-12-11T03:04:17.575Z] OBTENIDO: POST /api/guides (editor) → HTTP 201, _status = draft
+[2026-12-11T03:04:17.598Z] anonimo GET /api/guides?where[slug][equals]=guia-de-prueba-editor → HTTP 200
+[2026-12-11T03:04:17.598Z] OBTENIDO: Visitante consulta el slug → totalDocs = 0

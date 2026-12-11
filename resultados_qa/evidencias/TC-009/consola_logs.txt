@@ -1,0 +1,3 @@
+[2026-12-11T03:04:48.535Z] anonimo POST /api/users/login → HTTP 200
+[2026-12-11T03:04:48.547Z] anonimo GET /api/users/me → HTTP 200
+[2026-12-11T03:04:48.547Z] OBTENIDO: Login de Ana → HTTP 200, token: *** (presente); /me → lector.ana@ludaria.test

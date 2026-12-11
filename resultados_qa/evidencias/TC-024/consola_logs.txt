@@ -1,0 +1,9 @@
+[2026-12-11T03:04:38.205Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:38.293Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:38.328Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:38.332Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:38.332Z] OBTENIDO: 2 toggles en paralelo del mismo paso → HTTP 200 y 200
+[2026-12-11T03:04:38.341Z] ana GET /api/progress?where[guide][equals]=34&depth=0 → HTTP 200
+[2026-12-11T03:04:38.341Z] OBTENIDO: Documentos de progreso de Ana para la guía: 1
+[2026-12-11T03:04:38.359Z] ana PATCH /api/progress/5 → HTTP 200
+[2026-12-11T03:04:38.359Z] OBTENIDO: PATCH con [s1, s1, s1, "id-falso"] → HTTP 200; guardado = ["6b1b682f1f06c5c53da40eac"]

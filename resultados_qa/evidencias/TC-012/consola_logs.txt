@@ -1,0 +1,16 @@
+[2026-12-11T03:04:46.870Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.938Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.938Z] OBTENIDO: Login correcto con cuenta bloqueada → HTTP 401: "This user is locked due to having too many failed login attempts."
+[2026-12-11T03:04:46.938Z] OBTENIDO: Mensaje genérico de credenciales erróneas: "The email or password provided is incorrect."
+[2026-12-11T03:04:47.056Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:47.096Z] [consola log] [HMR] connected
+[2026-12-11T03:04:47.198Z] [consola error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[2026-12-11T03:04:47.219Z] OBTENIDO: Web muestra: "Correo o contraseña incorrectos"
+[2026-12-11T03:04:47.245Z] Captura guardada: captura.png
+[2026-12-11T03:04:47.278Z] Captura guardada: captura_fallo.png
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: "The email or password provided is incorrect."
+Received: "This user is locked due to having too many failed login attempts."

@@ -1,0 +1,10 @@
+[2026-12-11T03:04:44.716Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.756Z] [consola log] [HMR] connected
+[2026-12-11T03:04:44.812Z] Captura guardada: q_sqli.png
+[2026-12-11T03:04:44.865Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.875Z] [consola log] [HMR] connected
+[2026-12-11T03:04:44.928Z] Captura guardada: q_porcentaje.png
+[2026-12-11T03:04:44.977Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.985Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.027Z] Captura guardada: q_guion_bajo.png
+[2026-12-11T03:04:45.027Z] OBTENIDO: Resultados: {"' OR 1=1 --":"HTTP 200, 0 resultados","%":"HTTP 200, 0 resultados","_":"HTTP 200, 0 resultados"}

@@ -1,0 +1,4 @@
+[2026-12-11T03:04:45.813Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:45.858Z] [consola log] [HMR] connected
+[2026-12-11T03:04:45.887Z] OBTENIDO: Mensaje: "No encontramos resultados para «zzqxjuego»"
+[2026-12-11T03:04:45.913Z] Captura guardada: captura.png

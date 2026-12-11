@@ -1,0 +1,8 @@
+[2026-12-11T03:04:39.179Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:39.192Z] carla GET /api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:39.214Z] carla POST /api/guides → HTTP 201
+[2026-12-11T03:04:39.214Z] Precondición: guía publicada con descripción maliciosa → HTTP 201
+[2026-12-11T03:04:39.374Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:39.415Z] [consola log] [HMR] connected
+[2026-12-11T03:04:40.944Z] OBTENIDO: Texto mostrado: "<img src=x onerror=alert(1)>"; diálogo alert ejecutado: false
+[2026-12-11T03:04:40.982Z] Captura guardada: captura.png

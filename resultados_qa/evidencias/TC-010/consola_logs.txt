@@ -1,0 +1,8 @@
+[2026-12-11T03:04:47.952Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:47.961Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:47.961Z] OBTENIDO: Contraseña errónea → HTTP 401 "The email or password provided is incorrect."; correo inexistente → HTTP 401 "The email or password provided is incorrect."
+[2026-12-11T03:04:48.088Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:48.126Z] [consola log] [HMR] connected
+[2026-12-11T03:04:48.214Z] [consola error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[2026-12-11T03:04:48.237Z] OBTENIDO: Web muestra: "Correo o contraseña incorrectos"
+[2026-12-11T03:04:48.263Z] Captura guardada: captura.png

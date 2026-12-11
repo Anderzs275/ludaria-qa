@@ -1,0 +1,82 @@
+[2026-12-11T03:04:43.655Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:43.695Z] [consola log] [HMR] connected
+[2026-12-11T03:04:43.748Z] [consola error] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/guias/eld..." tree={[...]} params={{slug:"elde..."}} renderTree={{...}} ...>
+          <SegmentViewNode type="page" pagePath="(frontend)...">
+            <SegmentTrieNode>
+            <GuidePage>
+              <GuideProgress guideId={33} slug="elden-ring..." loggedIn={false} allStepIds={[...]} initial={[...]}>
+                <nav>
+                <header>
+                <div className="grid gap-8...">
+                  <aside>
+                  <section className="space-y-8">
+                    <div>
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={false}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={false}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    <article className={"card p-6 "} data-testid="step" data-step-id="6b1b682f1f...">
+                      <div className="mb-3 flex ...">
+                        <div>
+                        <StepCheck stepId="6b1b682f1f...">
+                          <label className="flex curso...">
+                            <input
+                              type="checkbox"
+                              checked={false}
+                              onChange={function onChange}
+                              className="h-4 w-4 accent-[#1ed5f2]"
+                              data-testid="step-checkbox"
+-                             style={{caret-color:"transparent"}}
+                            >
+                            ...
+                      ...
+                    ...
+          ...
+        ...
+
+[2026-12-11T03:04:43.789Z] Captura guardada: capitulo_1.png
+[2026-12-11T03:04:43.892Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:43.903Z] [consola log] [HMR] connected
+[2026-12-11T03:04:43.951Z] Captura guardada: capitulo_3.png
+[2026-12-11T03:04:43.951Z] OBTENIDO: Cap. 1: anterior=0, siguiente=1; Cap. 3: anterior=1, siguiente=0

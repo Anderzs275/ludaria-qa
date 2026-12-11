@@ -1,0 +1,19 @@
+[2026-12-11T03:04:36.567Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:36.655Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:36.671Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:36.689Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:36.811Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:36.853Z] [consola log] [HMR] connected
+[2026-12-11T03:04:37.165Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:37.174Z] [consola log] [HMR] connected
+[2026-12-11T03:04:37.365Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:37.374Z] [consola log] [HMR] connected
+[2026-12-11T03:04:37.670Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:37.683Z] [consola log] [HMR] connected
+[2026-12-11T03:04:37.684Z] Sesión cerrada desde el perfil
+[2026-12-11T03:04:37.755Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:37.764Z] [consola log] [HMR] connected
+[2026-12-11T03:04:37.992Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:38.002Z] [consola log] [HMR] connected
+[2026-12-11T03:04:38.031Z] OBTENIDO: Tras cerrar y abrir sesión: 66%, casillas = [true,true,false]
+[2026-12-11T03:04:38.065Z] Captura guardada: captura.png

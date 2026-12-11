@@ -1,0 +1,17 @@
+[2026-12-11T03:04:23.475Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:23.560Z] diego POST /api/users/login → HTTP 200
+[2026-12-11T03:04:23.578Z] diego POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:23.665Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:23.675Z] ana GET /api/progress/3 → HTTP 404
+[2026-12-11T03:04:23.688Z] ana PATCH /api/progress/3 → HTTP 403
+[2026-12-11T03:04:23.697Z] diego GET /api/users/me → HTTP 200
+[2026-12-11T03:04:23.706Z] ana GET /api/progress?where[user][equals]=28 → HTTP 200
+[2026-12-11T03:04:23.718Z] diego GET /api/progress/3 → HTTP 200
+[2026-12-11T03:04:23.718Z] OBTENIDO: Ana GET progreso de Diego → HTTP 404; PATCH → HTTP 403; listado filtrado por Diego → 0 docs
+[2026-12-11T03:04:23.718Z] OBTENIDO: Progreso de Diego después: ["6b1b682f1f06c5c53da40eac"]
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 404
+Received: 403

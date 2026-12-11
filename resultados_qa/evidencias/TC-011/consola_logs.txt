@@ -1,0 +1,14 @@
+[2026-12-11T03:04:46.087Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.157Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.228Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.299Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.373Z] anonimo POST /api/users/login → HTTP 200
+[2026-12-11T03:04:46.373Z] OBTENIDO: Tras 4 fallos, login correcto → HTTP 200
+[2026-12-11T03:04:46.383Z] anonimo POST /api/users/logout → HTTP 200
+[2026-12-11T03:04:46.454Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.528Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.604Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.676Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.753Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.762Z] anonimo POST /api/users/login → HTTP 401
+[2026-12-11T03:04:46.762Z] OBTENIDO: 5 fallos → [401,401,401,401,401]; login correcto después → HTTP 401 "This user is locked due to having too many failed login attempts."

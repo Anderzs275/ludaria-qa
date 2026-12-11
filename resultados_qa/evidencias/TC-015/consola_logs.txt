@@ -1,0 +1,6 @@
+[2026-12-11T03:04:43.230Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:43.272Z] [consola log] [HMR] connected
+[2026-12-11T03:04:43.334Z] OBTENIDO: Título: ELDEN RING: SHADOW OF THE ERDTREE — RECORRIDO COMPLETO AL 100%
+[2026-12-11T03:04:43.334Z] OBTENIDO: Índice: ["01. Preparación y requisitos 3 pasos","02. Llanura de las Tumbas y Almacén Central 1 perdible 3 pasos","03. Castillo de Ensis 2 pasos"]
+[2026-12-11T03:04:43.334Z] OBTENIDO: Pasos del capítulo 1: ["PASO 1: DERROTAR A MOHG, SEÑOR DE LA SANGRE","PASO 2: DERROTAR A RADAHN, AZOTE DE LAS ESTRELLAS","PASO 3: TOCAR LA MANO DE MIQUELLA"]
+[2026-12-11T03:04:43.367Z] Captura guardada: captura.png

@@ -1,0 +1,221 @@
+[
+  {
+    "actor": "carla",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "admin.carla@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 74,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965457,
+        "token": "***",
+        "user": {
+          "id": 30,
+          "username": "carla_admin",
+          "role": "admin",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.332Z",
+          "email": "admin.carla@ludaria.test",
+          "sessions": [
+            {
+              "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+              "createdAt": "2026-12-11T03:04:17.530Z",
+              "expiresAt": "2026-12-11T05:04:17.530Z"
+            },
+            {
+              "id": "90d6f905-de4d-418b-aced-66bffa38a9b6",
+              "createdAt": "2026-12-11T03:04:17.755Z",
+              "expiresAt": "2026-12-11T05:04:17.755Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-de-prueba-editor&draft=true&depth=0&limit=1"
+    },
+    "response": {
+      "status": 200,
+      "ms": 12,
+      "body": {
+        "docs": [
+          {
+            "id": 41,
+            "title": "Guía de prueba editor",
+            "slug": "guia-de-prueba-editor",
+            "game": 21,
+            "summary": null,
+            "author": null,
+            "featured": false,
+            "chapters": [],
+            "createdBy": 29,
+            "updatedBy": 29,
+            "searchText": "guia de prueba editor",
+            "updatedAt": "2026-12-11T03:04:17.562Z",
+            "createdAt": "2026-12-11T03:04:17.561Z",
+            "_status": "draft"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 1,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "bruno",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "editor.bruno@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 85,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965457,
+        "token": "***",
+        "user": {
+          "id": 29,
+          "username": "bruno_editor",
+          "role": "editor",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.267Z",
+          "email": "editor.bruno@ludaria.test",
+          "sessions": [
+            {
+              "id": "819f2a44-ff3a-4742-bd10-dbc0e9e3624c",
+              "createdAt": "2026-12-11T03:04:17.447Z",
+              "expiresAt": "2026-12-11T05:04:17.447Z"
+            },
+            {
+              "id": "6391e5bc-75db-4500-a487-efd11b4b61b8",
+              "createdAt": "2026-12-11T03:04:17.852Z",
+              "expiresAt": "2026-12-11T05:04:17.852Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "bruno",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/guides/41",
+      "body": {
+        "_status": "published"
+      }
+    },
+    "response": {
+      "status": 403,
+      "ms": 10,
+      "body": {
+        "errors": [
+          {
+            "message": "You are not allowed to perform this action."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "admin.carla@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 75,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965457,
+        "token": "***",
+        "user": {
+          "id": 30,
+          "username": "carla_admin",
+          "role": "admin",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.332Z",
+          "email": "admin.carla@ludaria.test",
+          "sessions": [
+            {
+              "id": "0df84230-4bda-4fd2-a356-bddd2fe89d4d",
+              "createdAt": "2026-12-11T03:04:17.530Z",
+              "expiresAt": "2026-12-11T05:04:17.530Z"
+            },
+            {
+              "id": "90d6f905-de4d-418b-aced-66bffa38a9b6",
+              "createdAt": "2026-12-11T03:04:17.755Z",
+              "expiresAt": "2026-12-11T05:04:17.755Z"
+            },
+            {
+              "id": "f2bc4723-7bca-4d33-bf5a-85b5d545072a",
+              "createdAt": "2026-12-11T03:04:17.936Z",
+              "expiresAt": "2026-12-11T05:04:17.936Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "carla",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides/41?draft=true&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 12,
+      "body": {
+        "id": 41,
+        "title": "Guía de prueba editor",
+        "slug": "guia-de-prueba-editor",
+        "game": 21,
+        "summary": null,
+        "author": null,
+        "featured": false,
+        "chapters": [],
+        "createdBy": 29,
+        "updatedBy": 29,
+        "searchText": "guia de prueba editor",
+        "updatedAt": "2026-12-11T03:04:17.562Z",
+        "createdAt": "2026-12-11T03:04:17.561Z",
+        "_status": "draft"
+      }
+    }
+  }
+]

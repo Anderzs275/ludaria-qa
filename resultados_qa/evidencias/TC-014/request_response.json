@@ -1,0 +1,24 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "' OR 1=1 --",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 13,
+      "body": {
+        "errors": [
+          {
+            "message": "The email or password provided is incorrect."
+          }
+        ]
+      }
+    }
+  }
+]

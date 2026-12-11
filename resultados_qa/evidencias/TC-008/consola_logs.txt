@@ -1,0 +1,5 @@
+[2026-12-11T03:04:50.824Z] anonimo POST /api/users → HTTP 400
+[2026-12-11T03:04:50.896Z] anonimo POST /api/users → HTTP 201
+[2026-12-11T03:04:50.970Z] anonimo POST /api/users → HTTP 201
+[2026-12-11T03:04:50.979Z] anonimo POST /api/users → HTTP 400
+[2026-12-11T03:04:50.979Z] OBTENIDO: Longitud → HTTP: {"2":400,"3":201,"20":201,"21":400}

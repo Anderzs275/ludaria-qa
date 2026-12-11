@@ -1,0 +1,4 @@
+[2026-12-11T03:04:42.699Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:42.742Z] [consola log] [HMR] connected
+[2026-12-11T03:04:42.811Z] OBTENIDO: Badge y alerta visibles; alerta antes de la descripción: true; contador en índice: ["1 perdible"]
+[2026-12-11T03:04:42.935Z] Captura guardada: captura.png

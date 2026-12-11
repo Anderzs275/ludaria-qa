@@ -1,0 +1,35 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "ana_dos",
+        "email": "ANA.PEREZ@LUDARIA.TEST",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 400,
+      "ms": 56,
+      "body": {
+        "errors": [
+          {
+            "name": "ValidationError",
+            "data": {
+              "collection": "users",
+              "errors": [
+                {
+                  "message": "A user with the given email is already registered.",
+                  "path": "email"
+                }
+              ]
+            },
+            "message": "The following field is invalid: email"
+          }
+        ]
+      }
+    }
+  }
+]

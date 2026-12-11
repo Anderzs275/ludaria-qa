@@ -1,0 +1,31 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users",
+      "body": {
+        "username": "luis_gomez",
+        "email": "  Luis.Gomez@Ludaria.TEST ",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 201,
+      "ms": 92,
+      "body": {
+        "doc": {
+          "id": 35,
+          "username": "luis_gomez",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:50.716Z",
+          "createdAt": "2026-12-11T03:04:50.716Z",
+          "email": "luis.gomez@ludaria.test",
+          "collection": "users",
+          "sessions": []
+        },
+        "message": "Usuario successfully created."
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+[2026-12-11T03:04:44.210Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.249Z] [consola log] [HMR] connected
+[2026-12-11T03:04:44.287Z] q=pokemon → 3 resultados
+[2026-12-11T03:04:44.362Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.371Z] [consola log] [HMR] connected
+[2026-12-11T03:04:44.389Z] q=POKÉMON → 3 resultados
+[2026-12-11T03:04:44.456Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:44.465Z] [consola log] [HMR] connected
+[2026-12-11T03:04:44.485Z] q=Pokémon → 3 resultados
+[2026-12-11T03:04:44.513Z] Captura guardada: captura.png
+[2026-12-11T03:04:44.513Z] OBTENIDO: Guía encontrada: {"pokemon":true,"POKÉMON":true,"Pokémon":true}

@@ -1,0 +1,8 @@
+[2026-12-11T03:04:51.991Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:52.001Z] carla GET /api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:52.017Z] carla PATCH /api/games/21 → HTTP 400
+[2026-12-11T03:04:52.042Z] carla PATCH /api/games/21 → HTTP 200
+[2026-12-11T03:04:52.057Z] carla PATCH /api/games/21 → HTTP 400
+[2026-12-11T03:04:52.071Z] carla PATCH /api/games/21 → HTTP 400
+[2026-12-11T03:04:52.099Z] carla PATCH /api/games/21 → HTTP 200
+[2026-12-11T03:04:52.099Z] OBTENIDO: dificultad 10.1 → 400; 10.0 → 200; rareza 100.1 → 400; horas 0 → 400

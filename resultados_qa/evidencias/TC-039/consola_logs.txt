@@ -1,0 +1,5 @@
+[2026-12-11T03:04:51.342Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:51.352Z] carla GET /api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:51.364Z] carla DELETE /api/games/21 → HTTP 400
+[2026-12-11T03:04:51.375Z] carla GET /api/games?where[slug][equals]=elden-ring-shadow-of-the-erdtree&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:51.375Z] OBTENIDO: DELETE juego con guías → HTTP 400 "El juego tiene guías asociadas"; juego sigue existiendo: true

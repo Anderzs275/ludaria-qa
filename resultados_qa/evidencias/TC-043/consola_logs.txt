@@ -1,0 +1,4 @@
+[2026-12-11T03:04:41.275Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:41.313Z] [consola log] [HMR] connected
+[2026-12-11T03:04:42.344Z] OBTENIDO: Término mostrado: «<script>alert(1)</script>»; diálogo alert ejecutado: false
+[2026-12-11T03:04:42.381Z] Captura guardada: captura.png

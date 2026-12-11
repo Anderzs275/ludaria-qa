@@ -1,0 +1,46 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.diego@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 12,
+      "body": {
+        "errors": [
+          {
+            "message": "This user is locked due to having too many failed login attempts."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 401,
+      "ms": 68,
+      "body": {
+        "errors": [
+          {
+            "message": "The email or password provided is incorrect."
+          }
+        ]
+      }
+    }
+  }
+]

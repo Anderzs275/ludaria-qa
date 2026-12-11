@@ -1,0 +1,60 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=black-myth-wukong-100"
+    },
+    "response": {
+      "status": 200,
+      "ms": 19,
+      "body": {
+        "docs": [],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 0,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=black-myth-wukong-100&draft=true"
+    },
+    "response": {
+      "status": 200,
+      "ms": 9,
+      "body": {
+        "docs": [],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 0,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?draft=true&limit=100&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 23,
+      "body": "{\"docs\":[{\"id\":40,\"title\":\"Hollow Knight: Silksong — guía del 100%\",\"slug\":\"hollow-knight-silksong-100\",\"game\":23,\"summary\":\"Guía publicada de un juego aún en borrador.\",\"author\":null,\"featured\":false,\"chapters\":[{\"id\":\"6b1b682f1f06c5c53da40f8a\",\"title\":\"Inicio\",\"steps\":[{\"id\":\"6b1b682f1f06c5c53da40f88\",\"title\":\"Paso 1\",\"description\":\"Instrucciones del paso 1.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40f89\",\"title\":\"Paso 2\",\"description\":\"Instrucciones del paso 2.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null}]}],\"createdBy\":null,\"updatedBy\":null,\"searchText\":\"hollow knight: silksong — guia del 100% guia publicada de un juego aun en borrador.\",\"updatedAt\":\"2026-12-11T03:04:15.462Z\",\"createdAt\":\"2026-12-11T03:04:15.462Z\",\"_status\":\"published\"},{\"id\":37,\"title\":\"Pokémon Leyendas Z-A: guía del 100%\",\"slug\":\"pokemon-leyendas-z-a-100\",\"game\":24,\"summary\":\"Todas las misiones secundarias y el Pokédex completo.\",\"author\":null,\"featured\":false,\"chapters\":[{\"id\":\"6b1b682f1f06c5c53da40f80\",\"title\":\"Ciudad Luminalia\",\"steps\":[{\"id\":\"6b1b682f1f06c5c53da40f7c\",\"title\":\"Paso 1\",\"description\":\"Instrucciones del paso 1.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40f7d\",\"title\":\"Paso 2\",\"description\":\"Instrucciones del paso 2.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40f7e\",\"title\":\"Paso 3\",\"description\":\"Instrucciones del paso 3.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40f7f\",\"title\":\"Paso 4\",\"description\":\"Instrucciones del paso 4.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null}]}],\"createdBy\":null,\"updatedBy\":null,\"searchText\":\"pokemon leyendas z-a: guia del 100% todas las misiones secundarias y el pokedex completo.\",\"updatedAt\":\"2026-12-11T03:04:15.443Z\",\"createdAt\":\"2026-12-11T03:04:15.443Z\",\"_status\":\"published\"},{\"id\":36,\"title\":\"Guía vacía\",\"slug\":\"guia-vacia\",\"game\":25,\"summary\":\"Guía publicada sin capítulos.\",\"author\":null,\"featured\":false,\"chapters\":[],\"createdBy\":null,\"updatedBy\":null,\"searchText\":\"guia vacia guia publicada sin capitulos.\",\"updatedAt\":\"2026-12-11T03:04:15.438Z\",\"createdAt\":\"2026-12-11T03:04:15.438Z\",\"_status\":\"published\"},{\"id\":35,\"title\":\"Guía de prueba — 200 pasos\",\"slug\":\"guia-prueba-200-pasos\",\"game\":25,\"summary\":\"Guía grande para validar redondeo y rendimiento.\",\"author\":null,\"featured\":false,\"chapters\":[{\"id\":\"6b1b682f1f06c5c53da40ee2\",\"title\":\"Bloque 1\",\"steps\":[{\"id\":\"6b1b682f1f06c5c53da40eb0\",\"title\":\"Tarea 1. 1\",\"description\":\"Instrucciones del tarea 1. 1.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb1\",\"title\":\"Tarea 1. 2\",\"description\":\"Instrucciones del tarea 1. 2.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb2\",\"title\":\"Tarea 1. 3\",\"description\":\"Instrucciones del tarea 1. 3.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb3\",\"title\":\"Tarea 1. 4\",\"description\":\"Instrucciones del tarea 1. 4.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWarning\":null},{\"id\":\"6b1b682f1f06c5c53da40eb4\",\"title\":\"Tarea 1. 5\",\"description\":\"Instrucciones del tarea 1. 5.\",\"image\":null,\"prerequisite\":null,\"reward\":null,\"trophy\":null,\"markerType\":null,\"isMissable\":false,\"missableWa… [truncado]"
+    }
+  }
+]

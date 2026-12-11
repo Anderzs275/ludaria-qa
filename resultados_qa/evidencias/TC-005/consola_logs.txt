@@ -1,0 +1,8 @@
+[2026-12-11T03:04:50.013Z] anonimo POST /api/users → HTTP 400
+[2026-12-11T03:04:50.013Z] OBTENIDO: Correo en mayúsculas ya registrado → HTTP 400 "A user with the given email is already registered."
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: "Este correo ya está en uso"
+Received: "A user with the given email is already registered."

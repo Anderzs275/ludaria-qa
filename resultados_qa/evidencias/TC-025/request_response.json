@@ -1,0 +1,409 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0"
+    },
+    "response": {
+      "status": 200,
+      "ms": 24,
+      "body": {
+        "docs": [
+          {
+            "id": 34,
+            "title": "Guía de prueba — 3 pasos",
+            "slug": "guia-prueba-3-pasos",
+            "game": 25,
+            "summary": "Guía mínima para validar el cálculo de progreso.",
+            "author": null,
+            "featured": false,
+            "chapters": [
+              {
+                "id": "6b1b682f1f06c5c53da40eaf",
+                "title": "Único capítulo",
+                "steps": [
+                  {
+                    "id": "6b1b682f1f06c5c53da40eac",
+                    "title": "Paso 1",
+                    "description": "Instrucciones del paso 1.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40ead",
+                    "title": "Paso 2",
+                    "description": "Instrucciones del paso 2.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  },
+                  {
+                    "id": "6b1b682f1f06c5c53da40eae",
+                    "title": "Paso 3",
+                    "description": "Instrucciones del paso 3.",
+                    "image": null,
+                    "prerequisite": null,
+                    "reward": null,
+                    "trophy": null,
+                    "markerType": null,
+                    "isMissable": false,
+                    "missableWarning": null
+                  }
+                ]
+              }
+            ],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "guia de prueba — 3 pasos guia minima para validar el calculo de progreso.",
+            "updatedAt": "2026-12-11T03:04:15.384Z",
+            "createdAt": "2026-12-11T03:04:15.384Z",
+            "_status": "published"
+          }
+        ],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 1,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.diego@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 85,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965463,
+        "token": "***",
+        "user": {
+          "id": 28,
+          "username": "diego_lector",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.204Z",
+          "email": "lector.diego@ludaria.test",
+          "sessions": [
+            {
+              "id": "1f17964b-6ae0-4378-a69a-2de0ed3b2227",
+              "createdAt": "2026-12-11T03:04:23.555Z",
+              "expiresAt": "2026-12-11T05:04:23.555Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "POST",
+      "url": "/api/progress/toggle",
+      "body": {
+        "guide": 34,
+        "stepId": "6b1b682f1f06c5c53da40eac",
+        "completed": true
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 18,
+      "body": {
+        "id": 3,
+        "completedSteps": [
+          "6b1b682f1f06c5c53da40eac"
+        ],
+        "done": 1,
+        "total": 3,
+        "percent": 33
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 86,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965463,
+        "token": "***",
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "GET",
+      "url": "/api/progress/3"
+    },
+    "response": {
+      "status": 404,
+      "ms": 10,
+      "body": {
+        "errors": [
+          {
+            "message": "Not Found"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "PATCH",
+      "url": "/api/progress/3",
+      "body": {
+        "completedSteps": []
+      }
+    },
+    "response": {
+      "status": 403,
+      "ms": 13,
+      "body": {
+        "errors": [
+          {
+            "message": "You are not allowed to perform this action."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "GET",
+      "url": "/api/users/me"
+    },
+    "response": {
+      "status": 200,
+      "ms": 9,
+      "body": {
+        "user": {
+          "id": 28,
+          "username": "diego_lector",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:15.204Z",
+          "createdAt": "2026-12-11T03:04:15.204Z",
+          "email": "lector.diego@ludaria.test",
+          "sessions": [
+            {
+              "id": "1f17964b-6ae0-4378-a69a-2de0ed3b2227",
+              "createdAt": "2026-12-11T03:04:23.555Z",
+              "expiresAt": "2026-12-11T05:04:23.555Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        },
+        "collection": "users",
+        "strategy": "local-jwt",
+        "exp": 1796965463,
+        "token": "***",
+        "message": "Account"
+      }
+    }
+  },
+  {
+    "actor": "ana",
+    "request": {
+      "method": "GET",
+      "url": "/api/progress?where[user][equals]=28"
+    },
+    "response": {
+      "status": 200,
+      "ms": 9,
+      "body": {
+        "docs": [],
+        "hasNextPage": false,
+        "hasPrevPage": false,
+        "limit": 10,
+        "nextPage": null,
+        "page": 1,
+        "pagingCounter": 1,
+        "prevPage": null,
+        "totalDocs": 0,
+        "totalPages": 1
+      }
+    }
+  },
+  {
+    "actor": "diego",
+    "request": {
+      "method": "GET",
+      "url": "/api/progress/3"
+    },
+    "response": {
+      "status": 200,
+      "ms": 12,
+      "body": {
+        "id": 3,
+        "user": {
+          "id": 28,
+          "username": "diego_lector",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:15.204Z",
+          "createdAt": "2026-12-11T03:04:15.204Z",
+          "email": "lector.diego@ludaria.test",
+          "sessions": [
+            {
+              "id": "1f17964b-6ae0-4378-a69a-2de0ed3b2227",
+              "createdAt": "2026-12-11T03:04:23.555Z",
+              "expiresAt": "2026-12-11T05:04:23.555Z"
+            }
+          ],
+          "collection": "users"
+        },
+        "guide": {
+          "id": 34,
+          "title": "Guía de prueba — 3 pasos",
+          "slug": "guia-prueba-3-pasos",
+          "game": {
+            "id": 25,
+            "title": "Juego de Prueba QA",
+            "slug": "juego-de-prueba-qa",
+            "cover": null,
+            "summary": "Juego ficticio para validar el cálculo del progreso.",
+            "developer": "Ludaria QA",
+            "publisher": null,
+            "releaseDate": null,
+            "platforms": [
+              "PC"
+            ],
+            "genres": [
+              "Prueba"
+            ],
+            "difficulty": 1,
+            "hoursTo100": 1,
+            "trophies": [],
+            "createdBy": null,
+            "updatedBy": null,
+            "searchText": "juego de prueba qa ludaria qa juego ficticio para validar el calculo del progreso.",
+            "updatedAt": "2026-12-11T03:04:15.367Z",
+            "createdAt": "2026-12-11T03:04:15.367Z",
+            "_status": "published"
+          },
+          "summary": "Guía mínima para validar el cálculo de progreso.",
+          "author": null,
+          "featured": false,
+          "chapters": [
+            {
+              "id": "6b1b682f1f06c5c53da40eaf",
+              "title": "Único capítulo",
+              "steps": [
+                {
+                  "id": "6b1b682f1f06c5c53da40eac",
+                  "title": "Paso 1",
+                  "description": "Instrucciones del paso 1.",
+                  "image": null,
+                  "prerequisite": null,
+                  "reward": null,
+                  "trophy": null,
+                  "markerType": null,
+                  "isMissable": false,
+                  "missableWarning": null
+                },
+                {
+                  "id": "6b1b682f1f06c5c53da40ead",
+                  "title": "Paso 2",
+                  "description": "Instrucciones del paso 2.",
+                  "image": null,
+                  "prerequisite": null,
+                  "reward": null,
+                  "trophy": null,
+                  "markerType": null,
+                  "isMissable": false,
+                  "missableWarning": null
+                },
+                {
+                  "id": "6b1b682f1f06c5c53da40eae",
+                  "title": "Paso 3",
+                  "description": "Instrucciones del paso 3.",
+                  "image": null,
+                  "prerequisite": null,
+                  "reward": null,
+                  "trophy": null,
+                  "markerType": null,
+                  "isMissable": false,
+                  "missableWarning": null
+                }
+              ]
+            }
+          ],
+          "createdBy": null,
+          "updatedBy": null,
+          "searchText": "guia de prueba — 3 pasos guia minima para validar el calculo de progreso.",
+          "updatedAt": "2026-12-11T03:04:15.384Z",
+          "createdAt": "2026-12-11T03:04:15.384Z",
+          "_status": "published"
+        },
+        "completedSteps": [
+          "6b1b682f1f06c5c53da40eac"
+        ],
+        "updatedAt": "2026-12-11T03:04:23.572Z",
+        "createdAt": "2026-12-11T03:04:23.572Z"
+      }
+    }
+  }
+]

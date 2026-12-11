@@ -1,0 +1,3 @@
+[2026-12-11T03:04:49.517Z] anonimo POST /api/users → HTTP 400
+[2026-12-11T03:04:49.591Z] anonimo POST /api/users → HTTP 201
+[2026-12-11T03:04:49.591Z] OBTENIDO: 7 caracteres → HTTP 400 "La contraseña debe tener entre 8 y 128 caracteres, con al menos una letra y un número"; 8 caracteres → HTTP 201

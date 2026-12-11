@@ -1,0 +1,15 @@
+[2026-12-11T03:04:24.839Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:24.883Z] [consola log] [HMR] connected
+[2026-12-11T03:04:25.014Z] OBTENIDO: Web: clic en Completado sin sesión → redirige a /login?next=%2Fguias%2Fguia-prueba-3-pasos
+[2026-12-11T03:04:25.064Z] Captura guardada: captura.png
+[2026-12-11T03:04:25.093Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:25.100Z] anonimo POST /api/progress/toggle → HTTP 401
+[2026-12-11T03:04:25.108Z] anonimo POST /api/progress → HTTP 403
+[2026-12-11T03:04:25.108Z] OBTENIDO: API sin sesión: POST /api/progress/toggle → HTTP 401; POST /api/progress → HTTP 403
+[2026-12-11T03:04:25.128Z] Captura guardada: captura_fallo.png
+
+ERROR DE ASERCIÓN:
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 401
+Received: 403

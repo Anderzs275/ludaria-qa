@@ -1,0 +1,194 @@
+[
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "POST",
+      "url": "/api/users/login",
+      "body": {
+        "email": "lector.ana@ludaria.test",
+        "password": "***"
+      }
+    },
+    "response": {
+      "status": 200,
+      "ms": 86,
+      "body": {
+        "message": "Authentication Passed",
+        "exp": 1796965488,
+        "token": "***",
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": null,
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            },
+            {
+              "id": "1b3c71aa-2235-439d-9d54-9831af9656fb",
+              "createdAt": "2026-12-11T03:04:24.522Z",
+              "expiresAt": "2026-12-11T05:04:24.522Z"
+            },
+            {
+              "id": "552ee895-d7b9-4e3c-8ae4-c245c55e5f1f",
+              "createdAt": "2026-12-11T03:04:25.842Z",
+              "expiresAt": "2026-12-11T05:04:25.842Z"
+            },
+            {
+              "id": "3ba2f558-cc38-4d25-9e8b-3f4f71b6c8aa",
+              "createdAt": "2026-12-11T03:04:35.093Z",
+              "expiresAt": "2026-12-11T05:04:35.093Z"
+            },
+            {
+              "id": "2d8db04e-7ca0-478c-8310-fd4fa73e611a",
+              "createdAt": "2026-12-11T03:04:35.704Z",
+              "expiresAt": "2026-12-11T05:04:35.704Z"
+            },
+            {
+              "id": "76ad6fdd-f8e9-40af-87c3-c9e3d85d8aaf",
+              "createdAt": "2026-12-11T03:04:36.130Z",
+              "expiresAt": "2026-12-11T05:04:36.130Z"
+            },
+            {
+              "id": "ebce334a-5db7-4026-811d-6a226f624aac",
+              "createdAt": "2026-12-11T03:04:36.650Z",
+              "expiresAt": "2026-12-11T05:04:36.650Z"
+            },
+            {
+              "id": "88e6eecb-a768-4503-b243-9e260f0f9553",
+              "createdAt": "2026-12-11T03:04:37.905Z",
+              "expiresAt": "2026-12-11T05:04:37.905Z"
+            },
+            {
+              "id": "51281cab-4c8c-45b3-835e-0206c14c45c6",
+              "createdAt": "2026-12-11T03:04:38.285Z",
+              "expiresAt": "2026-12-11T05:04:38.285Z"
+            },
+            {
+              "id": "e9b590e8-e524-4b07-91a5-dc203e28c106",
+              "createdAt": "2026-12-11T03:04:38.802Z",
+              "expiresAt": "2026-12-11T05:04:38.802Z"
+            },
+            {
+              "id": "f2bd5791-98cc-4734-b7be-e3cd4ee26a90",
+              "createdAt": "2026-12-11T03:04:48.529Z",
+              "expiresAt": "2026-12-11T05:04:48.529Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        }
+      }
+    }
+  },
+  {
+    "actor": "anonimo",
+    "request": {
+      "method": "GET",
+      "url": "/api/users/me"
+    },
+    "response": {
+      "status": 200,
+      "ms": 12,
+      "body": {
+        "user": {
+          "id": 27,
+          "username": "ana_lectora",
+          "role": "lector",
+          "updatedAt": "2026-12-11T03:04:48.530Z",
+          "createdAt": "2026-12-11T03:04:15.140Z",
+          "email": "lector.ana@ludaria.test",
+          "sessions": [
+            {
+              "id": "3a3675f3-eb85-4737-b2ce-0b43c9771353",
+              "createdAt": "2026-12-11T03:04:18.389Z",
+              "expiresAt": "2026-12-11T05:04:18.389Z"
+            },
+            {
+              "id": "5bd06ccf-64c3-440b-928a-b39ba68b970f",
+              "createdAt": "2026-12-11T03:04:19.470Z",
+              "expiresAt": "2026-12-11T05:04:19.470Z"
+            },
+            {
+              "id": "22395de1-8d14-480b-8c0f-193cb3930be6",
+              "createdAt": "2026-12-11T03:04:23.661Z",
+              "expiresAt": "2026-12-11T05:04:23.661Z"
+            },
+            {
+              "id": "1b3c71aa-2235-439d-9d54-9831af9656fb",
+              "createdAt": "2026-12-11T03:04:24.522Z",
+              "expiresAt": "2026-12-11T05:04:24.522Z"
+            },
+            {
+              "id": "552ee895-d7b9-4e3c-8ae4-c245c55e5f1f",
+              "createdAt": "2026-12-11T03:04:25.842Z",
+              "expiresAt": "2026-12-11T05:04:25.842Z"
+            },
+            {
+              "id": "3ba2f558-cc38-4d25-9e8b-3f4f71b6c8aa",
+              "createdAt": "2026-12-11T03:04:35.093Z",
+              "expiresAt": "2026-12-11T05:04:35.093Z"
+            },
+            {
+              "id": "2d8db04e-7ca0-478c-8310-fd4fa73e611a",
+              "createdAt": "2026-12-11T03:04:35.704Z",
+              "expiresAt": "2026-12-11T05:04:35.704Z"
+            },
+            {
+              "id": "76ad6fdd-f8e9-40af-87c3-c9e3d85d8aaf",
+              "createdAt": "2026-12-11T03:04:36.130Z",
+              "expiresAt": "2026-12-11T05:04:36.130Z"
+            },
+            {
+              "id": "ebce334a-5db7-4026-811d-6a226f624aac",
+              "createdAt": "2026-12-11T03:04:36.650Z",
+              "expiresAt": "2026-12-11T05:04:36.650Z"
+            },
+            {
+              "id": "88e6eecb-a768-4503-b243-9e260f0f9553",
+              "createdAt": "2026-12-11T03:04:37.905Z",
+              "expiresAt": "2026-12-11T05:04:37.905Z"
+            },
+            {
+              "id": "51281cab-4c8c-45b3-835e-0206c14c45c6",
+              "createdAt": "2026-12-11T03:04:38.285Z",
+              "expiresAt": "2026-12-11T05:04:38.285Z"
+            },
+            {
+              "id": "e9b590e8-e524-4b07-91a5-dc203e28c106",
+              "createdAt": "2026-12-11T03:04:38.802Z",
+              "expiresAt": "2026-12-11T05:04:38.802Z"
+            },
+            {
+              "id": "f2bd5791-98cc-4734-b7be-e3cd4ee26a90",
+              "createdAt": "2026-12-11T03:04:48.529Z",
+              "expiresAt": "2026-12-11T05:04:48.529Z"
+            }
+          ],
+          "collection": "users",
+          "_strategy": "local-jwt"
+        },
+        "collection": "users",
+        "strategy": "local-jwt",
+        "exp": 1796965488,
+        "token": "***",
+        "message": "Account"
+      }
+    }
+  }
+]

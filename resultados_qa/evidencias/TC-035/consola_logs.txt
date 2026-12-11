@@ -1,0 +1,61 @@
+[2026-12-11T03:04:20.986Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:21.013Z] carla GET /api/guides?where[slug][equals]=guia-de-prueba-editor&draft=true&depth=0&limit=1 → HTTP 200
+[2026-12-11T03:04:21.088Z] carla POST /api/users/login → HTTP 200
+[2026-12-11T03:04:21.116Z] carla PATCH /api/guides/41 → HTTP 200
+[2026-12-11T03:04:21.116Z] OBTENIDO: PATCH _status=published (admin) → HTTP 200
+[2026-12-11T03:04:21.282Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:21.323Z] [consola log] [HMR] connected
+[2026-12-11T03:04:21.324Z] OBTENIDO: Web /guias/guia-de-prueba-editor tras publicar → HTTP 200
+[2026-12-11T03:04:21.361Z] [consola error] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/guias/gui..." notFound={{...}} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/guias/gui..." tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="layout" pagePath="(frontend)...">
+                  <SegmentTrieNode>
+                  <link>
+                  <script>
+                  <RootLayout>
+                    <html lang="es" className="barlow_4a2...">
+                      <body className="min-h-scre...">
+                        <header className="sticky top...">
+                          <div className="mx-auto fl...">
+                            <LinkComponent>
+                            <nav>
+                            <form action="/buscar" method="get" role="search" className="ml-auto fl...">
+                              <label>
+                              <input
+                                id="q"
+                                name="q"
+                                type="search"
+                                placeholder="Buscar guías, juegos, noticias…"
+                                className="input !py-1.5"
+                                data-testid="search-input"
+-                               style={{caret-color:"transparent"}}
+                              >
+                            ...
+                        ...
+              ...
+
+[2026-12-11T03:04:21.391Z] Captura guardada: publicada.png
+[2026-12-11T03:04:21.418Z] carla PATCH /api/guides/41 → HTTP 200
+[2026-12-11T03:04:21.418Z] OBTENIDO: PATCH _status=draft (admin) → HTTP 200
+[2026-12-11T03:04:21.461Z] [consola error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-11T03:04:21.487Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:21.499Z] [consola log] [HMR] connected
+[2026-12-11T03:04:21.500Z] OBTENIDO: Web tras despublicar → HTTP 404
+[2026-12-11T03:04:21.562Z] Captura guardada: despublicada.png

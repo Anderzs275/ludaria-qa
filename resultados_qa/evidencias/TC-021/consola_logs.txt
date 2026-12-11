@@ -1,0 +1,13 @@
+[2026-12-11T03:04:35.628Z] anonimo GET /api/guides?where[slug][equals]=guia-prueba-3-pasos&depth=0 → HTTP 200
+[2026-12-11T03:04:35.710Z] ana POST /api/users/login → HTTP 200
+[2026-12-11T03:04:35.731Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:35.751Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:35.772Z] ana POST /api/progress/toggle → HTTP 200
+[2026-12-11T03:04:35.912Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:35.956Z] [consola log] [HMR] connected
+[2026-12-11T03:04:36.229Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:36.239Z] [consola log] [HMR] connected
+[2026-12-11T03:04:36.335Z] Captura guardada: marcado.png
+[2026-12-11T03:04:36.404Z] Captura guardada: desmarcado.png
+[2026-12-11T03:04:36.432Z] ana GET /api/progress?where[guide][equals]=34&depth=0 → HTTP 200
+[2026-12-11T03:04:36.432Z] OBTENIDO: Web: 0% → 33% al marcar → 0% al desmarcar; servidor guarda []

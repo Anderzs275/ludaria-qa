@@ -1,0 +1,4 @@
+[2026-12-11T03:04:23.081Z] [consola info] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2026-12-11T03:04:23.121Z] [consola log] [HMR] connected
+[2026-12-11T03:04:23.161Z] OBTENIDO: Resultados para "Wukong": ["BLACK MYTH: WUKONG"]
+[2026-12-11T03:04:23.196Z] Captura guardada: captura.png
