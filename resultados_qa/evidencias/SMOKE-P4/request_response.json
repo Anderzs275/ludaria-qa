@@ -1,0 +1,409 @@
+{
+  "id": "SMOKE-P4",
+  "prio": "P4",
+  "requisito": "RT-07",
+  "status": "PASSED",
+  "criterios": {
+    "lcp_ms": 2500,
+    "api_p95_ms": 500
+  },
+  "env": {
+    "fecha": "2026-12-16T01:28:33.663Z",
+    "base": "http://localhost:3000",
+    "modo": "producción (next build + next start)",
+    "lighthouse": "12.8.2",
+    "node": "v26.15.0",
+    "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+    "ram_gb": 31
+  },
+  "pages": [
+    {
+      "name": "portada",
+      "url": "/",
+      "mode": "escritorio",
+      "median": {
+        "lcp": 599,
+        "fcp": 248,
+        "tbt": 0,
+        "cls": 0,
+        "ttfb": 19,
+        "score": 100
+      },
+      "runs": [
+        {
+          "lcp": 599,
+          "fcp": 248,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 19,
+          "score": 100
+        },
+        {
+          "lcp": 593,
+          "fcp": 245,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 17,
+          "score": 100
+        },
+        {
+          "lcp": 620,
+          "fcp": 247,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 20,
+          "score": 100
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "guia",
+      "url": "/guias/elden-ring-shadow-erdtree-100",
+      "mode": "escritorio",
+      "median": {
+        "lcp": 639,
+        "fcp": 247,
+        "tbt": 0,
+        "cls": 0,
+        "ttfb": 11,
+        "score": 100
+      },
+      "runs": [
+        {
+          "lcp": 639,
+          "fcp": 247,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 11,
+          "score": 100
+        },
+        {
+          "lcp": 636,
+          "fcp": 245,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 11,
+          "score": 100
+        },
+        {
+          "lcp": 665,
+          "fcp": 248,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 13,
+          "score": 100
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "guia_200_pasos",
+      "url": "/guias/guia-prueba-200-pasos",
+      "mode": "escritorio",
+      "median": {
+        "lcp": 645,
+        "fcp": 253,
+        "tbt": 0,
+        "cls": 0,
+        "ttfb": 20,
+        "score": 100
+      },
+      "runs": [
+        {
+          "lcp": 646,
+          "fcp": 248,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 33,
+          "score": 100
+        },
+        {
+          "lcp": 645,
+          "fcp": 253,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 20,
+          "score": 100
+        },
+        {
+          "lcp": 637,
+          "fcp": 250,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 20,
+          "score": 100
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "ficha",
+      "url": "/juegos/elden-ring-shadow-of-the-erdtree",
+      "mode": "escritorio",
+      "median": {
+        "lcp": 612,
+        "fcp": 245,
+        "tbt": 0,
+        "cls": 0,
+        "ttfb": 14,
+        "score": 100
+      },
+      "runs": [
+        {
+          "lcp": 605,
+          "fcp": 247,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 14,
+          "score": 100
+        },
+        {
+          "lcp": 612,
+          "fcp": 245,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 14,
+          "score": 100
+        },
+        {
+          "lcp": 615,
+          "fcp": 246,
+          "tbt": 0,
+          "cls": 0,
+          "ttfb": 12,
+          "score": 100
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "portada",
+      "url": "/",
+      "mode": "movil",
+      "median": {
+        "lcp": 2831,
+        "fcp": 909,
+        "tbt": 63,
+        "cls": 0,
+        "ttfb": 19,
+        "score": 96
+      },
+      "runs": [
+        {
+          "lcp": 2869,
+          "fcp": 906,
+          "tbt": 41,
+          "cls": 0,
+          "ttfb": 26,
+          "score": 95
+        },
+        {
+          "lcp": 2831,
+          "fcp": 909,
+          "tbt": 63,
+          "cls": 0,
+          "ttfb": 19,
+          "score": 96
+        },
+        {
+          "lcp": 2815,
+          "fcp": 906,
+          "tbt": 53,
+          "cls": 0,
+          "ttfb": 18,
+          "score": 96
+        }
+      ],
+      "ok": false
+    },
+    {
+      "name": "guia",
+      "url": "/guias/elden-ring-shadow-erdtree-100",
+      "mode": "movil",
+      "median": {
+        "lcp": 2952,
+        "fcp": 907,
+        "tbt": 39,
+        "cls": 0,
+        "ttfb": 13,
+        "score": 95
+      },
+      "runs": [
+        {
+          "lcp": 2952,
+          "fcp": 907,
+          "tbt": 39,
+          "cls": 0,
+          "ttfb": 13,
+          "score": 95
+        },
+        {
+          "lcp": 2945,
+          "fcp": 905,
+          "tbt": 34,
+          "cls": 0,
+          "ttfb": 12,
+          "score": 95
+        },
+        {
+          "lcp": 2964,
+          "fcp": 905,
+          "tbt": 53,
+          "cls": 0,
+          "ttfb": 12,
+          "score": 95
+        }
+      ],
+      "ok": false
+    },
+    {
+      "name": "guia_200_pasos",
+      "url": "/guias/guia-prueba-200-pasos",
+      "mode": "movil",
+      "median": {
+        "lcp": 2964,
+        "fcp": 907,
+        "tbt": 51,
+        "cls": 0,
+        "ttfb": 21,
+        "score": 95
+      },
+      "runs": [
+        {
+          "lcp": 2963,
+          "fcp": 906,
+          "tbt": 50,
+          "cls": 0,
+          "ttfb": 24,
+          "score": 95
+        },
+        {
+          "lcp": 2977,
+          "fcp": 908,
+          "tbt": 30,
+          "cls": 0,
+          "ttfb": 21,
+          "score": 95
+        },
+        {
+          "lcp": 2964,
+          "fcp": 907,
+          "tbt": 51,
+          "cls": 0,
+          "ttfb": 21,
+          "score": 95
+        }
+      ],
+      "ok": false
+    },
+    {
+      "name": "ficha",
+      "url": "/juegos/elden-ring-shadow-of-the-erdtree",
+      "mode": "movil",
+      "median": {
+        "lcp": 2809,
+        "fcp": 905,
+        "tbt": 50,
+        "cls": 0,
+        "ttfb": 12,
+        "score": 96
+      },
+      "runs": [
+        {
+          "lcp": 2809,
+          "fcp": 905,
+          "tbt": 50,
+          "cls": 0,
+          "ttfb": 12,
+          "score": 96
+        },
+        {
+          "lcp": 2807,
+          "fcp": 905,
+          "tbt": 48,
+          "cls": 0,
+          "ttfb": 11,
+          "score": 96
+        },
+        {
+          "lcp": 2820,
+          "fcp": 907,
+          "tbt": 56,
+          "cls": 0,
+          "ttfb": 14,
+          "score": 96
+        }
+      ],
+      "ok": false
+    }
+  ],
+  "api": [
+    {
+      "name": "GET /api/guides (listado)",
+      "n": 100,
+      "codes": {
+        "200": 100
+      },
+      "p50": 11.5,
+      "p95": 13.5,
+      "max": 14.6,
+      "ok": true
+    },
+    {
+      "name": "GET /api/guides (guía de 200 pasos)",
+      "n": 100,
+      "codes": {
+        "200": 100
+      },
+      "p50": 8.8,
+      "p95": 10.9,
+      "max": 12.3,
+      "ok": true
+    },
+    {
+      "name": "GET /api/games (listado)",
+      "n": 100,
+      "codes": {
+        "200": 100
+      },
+      "p50": 3.5,
+      "p95": 4.5,
+      "max": 5.5,
+      "ok": true
+    },
+    {
+      "name": "GET /api/news (listado)",
+      "n": 100,
+      "codes": {
+        "200": 100
+      },
+      "p50": 3.8,
+      "p95": 4.8,
+      "max": 5.9,
+      "ok": true
+    },
+    {
+      "name": "POST /api/progress/toggle (200 pasos)",
+      "n": 100,
+      "codes": {
+        "200": 100
+      },
+      "p50": 21.9,
+      "p95": 27.6,
+      "max": 33.2,
+      "ok": true
+    },
+    {
+      "name": "POST /api/users/login",
+      "n": 30,
+      "codes": {
+        "200": 30
+      },
+      "p50": 71.5,
+      "p95": 80.3,
+      "max": 92.3,
+      "ok": true
+    }
+  ]
+}

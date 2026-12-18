@@ -1,0 +1,30 @@
+[2026-12-16T01:23:06.329Z] Lighthouse escritorio / corrida 1 → LCP 599 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:23:19.614Z] Lighthouse escritorio / corrida 2 → LCP 593 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:23:33.689Z] Lighthouse escritorio / corrida 3 → LCP 620 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:23:47.426Z] Lighthouse escritorio /guias/elden-ring-shadow-erdtree-100 corrida 1 → LCP 639 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:24:00.997Z] Lighthouse escritorio /guias/elden-ring-shadow-erdtree-100 corrida 2 → LCP 636 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:24:14.596Z] Lighthouse escritorio /guias/elden-ring-shadow-erdtree-100 corrida 3 → LCP 665 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:24:28.540Z] Lighthouse escritorio /guias/guia-prueba-200-pasos corrida 1 → LCP 646 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:24:42.311Z] Lighthouse escritorio /guias/guia-prueba-200-pasos corrida 2 → LCP 645 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:24:56.155Z] Lighthouse escritorio /guias/guia-prueba-200-pasos corrida 3 → LCP 637 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:25:10.237Z] Lighthouse escritorio /juegos/elden-ring-shadow-of-the-erdtree corrida 1 → LCP 605 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:25:24.119Z] Lighthouse escritorio /juegos/elden-ring-shadow-of-the-erdtree corrida 2 → LCP 612 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:25:37.999Z] Lighthouse escritorio /juegos/elden-ring-shadow-of-the-erdtree corrida 3 → LCP 615 ms, TBT 0 ms, CLS 0, puntaje 100
+[2026-12-16T01:25:52.045Z] Lighthouse movil / corrida 1 → LCP 2869 ms, TBT 41 ms, CLS 0, puntaje 95
+[2026-12-16T01:26:05.703Z] Lighthouse movil / corrida 2 → LCP 2831 ms, TBT 63 ms, CLS 0, puntaje 96
+[2026-12-16T01:26:19.406Z] Lighthouse movil / corrida 3 → LCP 2815 ms, TBT 53 ms, CLS 0, puntaje 96
+[2026-12-16T01:26:32.951Z] Lighthouse movil /guias/elden-ring-shadow-erdtree-100 corrida 1 → LCP 2952 ms, TBT 39 ms, CLS 0, puntaje 95
+[2026-12-16T01:26:46.684Z] Lighthouse movil /guias/elden-ring-shadow-erdtree-100 corrida 2 → LCP 2945 ms, TBT 34 ms, CLS 0, puntaje 95
+[2026-12-16T01:27:00.500Z] Lighthouse movil /guias/elden-ring-shadow-erdtree-100 corrida 3 → LCP 2964 ms, TBT 53 ms, CLS 0, puntaje 95
+[2026-12-16T01:27:14.361Z] Lighthouse movil /guias/guia-prueba-200-pasos corrida 1 → LCP 2963 ms, TBT 50 ms, CLS 0, puntaje 95
+[2026-12-16T01:27:28.560Z] Lighthouse movil /guias/guia-prueba-200-pasos corrida 2 → LCP 2977 ms, TBT 30 ms, CLS 0, puntaje 95
+[2026-12-16T01:27:44.258Z] Lighthouse movil /guias/guia-prueba-200-pasos corrida 3 → LCP 2964 ms, TBT 51 ms, CLS 0, puntaje 95
+[2026-12-16T01:27:58.141Z] Lighthouse movil /juegos/elden-ring-shadow-of-the-erdtree corrida 1 → LCP 2809 ms, TBT 50 ms, CLS 0, puntaje 96
+[2026-12-16T01:28:11.705Z] Lighthouse movil /juegos/elden-ring-shadow-of-the-erdtree corrida 2 → LCP 2807 ms, TBT 48 ms, CLS 0, puntaje 96
+[2026-12-16T01:28:25.481Z] Lighthouse movil /juegos/elden-ring-shadow-of-the-erdtree corrida 3 → LCP 2820 ms, TBT 56 ms, CLS 0, puntaje 96
+[2026-12-16T01:28:26.969Z] API GET /api/guides (listado): n=100 HTTP {"200":100} p50 11.5 ms, p95 13.5 ms, máx 14.6 ms
+[2026-12-16T01:28:27.920Z] API GET /api/guides (guía de 200 pasos): n=100 HTTP {"200":100} p50 8.8 ms, p95 10.9 ms, máx 12.3 ms
+[2026-12-16T01:28:28.298Z] API GET /api/games (listado): n=100 HTTP {"200":100} p50 3.5 ms, p95 4.5 ms, máx 5.5 ms
+[2026-12-16T01:28:28.717Z] API GET /api/news (listado): n=100 HTTP {"200":100} p50 3.8 ms, p95 4.8 ms, máx 5.9 ms
+[2026-12-16T01:28:31.123Z] API POST /api/progress/toggle (200 pasos): n=100 HTTP {"200":100} p50 21.9 ms, p95 27.6 ms, máx 33.2 ms
+[2026-12-16T01:28:33.663Z] API POST /api/users/login: n=30 HTTP {"200":30} p50 71.5 ms, p95 80.3 ms, máx 92.3 ms

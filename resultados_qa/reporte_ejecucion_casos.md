@@ -8,7 +8,7 @@
 | Datos | `npm run seed` recargado justo antes de la corrida (ver `docs/ambiente-qa.md`) |
 | Herramienta | Playwright 1.63 (API REST + navegador Chromium), suite en `web/qa-tests/` |
 | Duración total | 28.8 s de ejecución de casos |
-| Orden | Prioridad RBT P1 → P2 → P3 (`03_estrategia-rbt.md`) |
+| Orden | Prioridad RBT P1 → P2 → P3 (`03_estrategia-rbt.md`); smoke P4 de rendimiento el 15 de diciembre (sección 5) |
 
 ## 1. Resumen Ejecutivo de Ejecución
 
@@ -161,15 +161,43 @@
 | EC-06-04 Comodines `%` y `_` | TC-044 | R = 12 · P2 | ✅ 0 resultados |
 | EC-01-10 Enumeración de cuentas | TC-010, TC-012 | R = 10 · P2 | ⚠️ El bloqueo revela la cuenta (DEF-05) |
 
-## 5. Notas de la Ejecución
+## 5. Smoke P4 · Rendimiento (RT-07)
+
+La estrategia RBT (área #14) planificó un smoke de rendimiento. Se ejecutó el **15 de diciembre de 2026**, después de la corrida funcional del 10 de diciembre, sobre la versión de producción (`next build` + `next start`), con Lighthouse 12.8.2 y datos semilla recargados. No es un caso TC-XXX: no se suma a los 45 casos ni cambia el % de éxito.
+
+**Resultado: ✅ PASSED con una observación en móvil.**
+
+| Página | LCP escritorio (criterio ≤ 2,5 s) | Estado | LCP móvil (informativo) |
+|---|:-:|:-:|:-:|
+| Portada `/` | 0,60 s | ✅ | 2,83 s |
+| Guía de ejemplo (8 pasos) | 0,64 s | ✅ | 2,95 s |
+| Guía de 200 pasos | 0,65 s | ✅ | 2,96 s |
+| Ficha de juego | 0,61 s | ✅ | 2,81 s |
+
+Cada valor es la mediana de 3 corridas.
+
+| Endpoint | Muestras | p50 | p95 (criterio ≤ 500 ms) | Estado |
+|---|:-:|:-:|:-:|:-:|
+| `GET /api/guides` (listado) | 100 | 11,5 ms | 13,5 ms | ✅ |
+| `GET /api/guides` (guía de 200 pasos) | 100 | 8,8 ms | 10,9 ms | ✅ |
+| `GET /api/games` | 100 | 3,5 ms | 4,5 ms | ✅ |
+| `GET /api/news` | 100 | 3,8 ms | 4,8 ms | ✅ |
+| `POST /api/progress/toggle` | 100 | 21,9 ms | 27,6 ms | ✅ |
+| `POST /api/users/login` | 30 | 71,5 ms | 80,3 ms | ✅ |
+
+- **OBS-01 · LCP en móvil por encima de 2,5 s:** con el perfil móvil de Lighthouse (CPU y red limitadas), las 4 páginas quedan entre 2,81 y 2,96 s. No se registra como defecto porque la meta se acordó para **escritorio** (pregunta 4 de la HU-002 base en `01_auditoria-requisitos.md`), pero RT-07 no aclara el dispositivo. Como la guía se consulta en el móvil mientras se juega, el PO debe decidir si la meta también aplica ahí.
+- **Límites de la medición:** un solo equipo (Ryzen 7 9700X), servidor y cliente en la misma máquina, peticiones en serie y pocos datos. No es una prueba de carga ni predice los tiempos en internet.
+- **Evidencia:** `evidencias/SMOKE-P4/` (resumen, log, JSON con todas las corridas y 4 reportes HTML de Lighthouse). Se repite con `node qa-tests/p4-rendimiento.mjs` desde `web/`.
+
+## 6. Notas de la Ejecución
 
 - **Corridas previas de preparación (descartadas):** antes de la corrida oficial se hicieron dos corridas de puesta a punto. Revelaron un **defecto de preparación del ambiente**: el hook que fuerza el rol "lector" en el registro también se aplicaba al script de semilla, así que **todas las cuentas semilla quedaron como lectores** (incluidos el editor y la administradora). Se corrigió en `web/src/collections/Users.ts` (el hook ya no actúa sobre la API local) y se verificó en la base de datos antes de la corrida oficial. También se ajustó la suite: (1) modo `default` en vez de `serial`, para que un fallo no salte los casos siguientes; (2) autenticación de la API con `Authorization: JWT`, porque Payload ignora la cookie sin cabecera `Origin` (protección CSRF); (3) lectura de `textContent` en lugar de `innerText` donde el CSS pasa el texto a mayúsculas.
-- **Cero evidencias falsas:** todos los resultados provienen de la corrida oficial. `_resultados.jsonl` y `_playwright-report.json` en `evidencias/` son la salida cruda.
+- **Cero evidencias falsas:** los resultados de los 45 casos provienen de la corrida oficial y los de rendimiento, del smoke P4. `_resultados.jsonl` y `_playwright-report.json` en `evidencias/` son la salida cruda.
 - **Anonimización:** los tokens JWT, contraseñas y cabeceras de autorización aparecen como `***` en todos los `request_response.json` y logs. Las cuentas son ficticias (`@ludaria.test`).
 - **Sesiones exploratorias (SBTM):** los 3 charters de `04_plan-exploratorio.md` quedan **pendientes de ejecución manual**. Varias hipótesis ya quedaron cubiertas por casos formales: HYP-01 (TC-034), HYP-02 (TC-037), HYP-03 (TC-007), HYP-04 (TC-025), HYP-07 (TC-018), HYP-12 (TC-044), HYP-13 (TC-040) e HYP-14 (TC-024).
-- **Riesgo residual (Fase 3):** rendimiento (P4) y responsive (P3, #13) no tienen caso formal en esta corrida.
+- **Riesgo residual (Fase 3):** responsive (P3, #13) no tiene caso formal en esta corrida. Rendimiento (P4) se cubrió con un smoke (sección 5), sin pruebas de carga.
 
-## 6. Estructura de Evidencias
+## 7. Estructura de Evidencias
 
 ```text
 resultados_qa/evidencias/
@@ -184,6 +212,11 @@ resultados_qa/evidencias/
 │   ├── captura_o_resumen.md
 │   └── *.png (casos de UI)
 ├── … (45 carpetas TC-XXX en total)
+├── SMOKE-P4/
+│   ├── request_response.json
+│   ├── consola_logs.txt
+│   ├── captura_o_resumen.md
+│   └── lighthouse_*.html
 ├── _resultados.jsonl
 └── _playwright-report.json
 ```
