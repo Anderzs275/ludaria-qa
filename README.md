@@ -17,7 +17,7 @@ Los riesgos críticos están controlados: ningún borrador llega al público, na
 
 | # | Entregable | Archivo |
 |:-:|---|---|
-| 1 | Presentación ejecutiva (Parte 1 Negocio · Parte 2 Técnica) | [presentacion_ejecutiva_qa.pptx](resultados_qa/presentacion_ejecutiva_qa.pptx) |
+| 1 | Presentación ejecutiva (Parte 1 Negocio · Parte 2 Técnica) | [Ludaria · Reporte de calidad del MVP v1.0.pdf](resultados_qa/Ludaria%20%C2%B7%20Reporte%20de%20calidad%20del%20MVP%20v1.0%20-%20Carlos%20Polanco.pdf) |
 | 2 | Requerimientos del sistema | [requerimientos-ludaria.md](docs/requerimientos-ludaria.md) |
 | 3 | Historias de usuario base | [HU-base-ludaria.md](docs/HU-base-ludaria.md) |
 | 4 | Historias de usuario refinadas | [HU-refinadas.md](resultados_qa/HU-refinadas.md) |
