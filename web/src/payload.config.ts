@@ -19,7 +19,11 @@ export default buildConfig({
   serverURL: process.env.NEXT_PUBLIC_SERVER_URL || 'http://localhost:3000',
   admin: {
     user: Users.slug,
-    meta: { titleSuffix: ' · Ludaria Admin' },
+    meta: {
+      titleSuffix: ' · Ludaria Admin',
+      // Dark Reader modifica el HTML antes de hidratar y rompe la hidratación del panel
+      other: { 'darkreader-lock': 'true' },
+    },
     importMap: {
       baseDir: path.resolve(dirname),
     },

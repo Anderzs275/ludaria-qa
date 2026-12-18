@@ -11,7 +11,7 @@ Ludaria es un portal de noticias y guías al 100 % de videojuegos. Ofrece guías
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 45 | 39 | 6 | 0 | 86.7 % | **NO-GO** (corrección acotada) |
 
-Los riesgos críticos están controlados: ningún borrador llega al público, nadie escala de rol, el progreso es privado y se calcula bien, y el sistema resiste XSS. Los 6 defectos son de contrato (códigos HTTP distintos a los acordados) y de idioma (mensajes en inglés). El detalle está en el [reporte de ejecución](resultados_qa/reporte_ejecucion_casos.md).
+Los riesgos críticos están controlados: ningún borrador llega al público, nadie escala de rol, el progreso es privado y se calcula bien, y el sistema resiste XSS. Los 6 defectos son de contrato (códigos HTTP distintos a los acordados) y de idioma (mensajes en inglés). Además, el smoke P4 de rendimiento pasó en escritorio (LCP de 0.60 a 0.65 s) y en la API (p95 de hasta 80 ms); en móvil el LCP es de 2.8 a 3.0 s y queda como observación. El detalle está en el [reporte de ejecución](resultados_qa/reporte_ejecucion_casos.md).
 
 ## Entregables
 
@@ -80,6 +80,20 @@ ludaria-qa/
    ```
 
    Los resultados se escriben en `resultados_qa/evidencias/`.
+
+5. Para el smoke P4 de rendimiento, detén `npm run dev` y usa la versión de producción (necesita Google Chrome):
+
+   ```powershell
+   npm run seed
+   npm run build
+   npm run start
+   ```
+
+   Y en otra terminal, dentro de `web/`:
+
+   ```powershell
+   node qa-tests/p4-rendimiento.mjs
+   ```
 
 Las cuentas de prueba y el contenido semilla están en [docs/ambiente-qa.md](docs/ambiente-qa.md).
 

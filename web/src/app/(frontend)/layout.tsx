@@ -15,12 +15,15 @@ const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500', '600'],
 export const metadata = {
   title: { default: 'Ludaria · Guías 100%, trofeos y noticias', template: '%s · Ludaria' },
   description: 'Guías paso a paso del 100%, trofeos, perdibles y noticias de videojuegos en español.',
+  // El sitio ya es oscuro: evita que la extensión Dark Reader lo recoloree
+  other: { 'darkreader-lock': 'true' },
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const user = await currentUser()
   return (
-    <html lang="es" className={`${barlow.variable} ${condensed.variable} ${mono.variable}`}>
+    // Las extensiones del navegador añaden atributos a <html> antes de que React hidrate
+    <html lang="es" className={`${barlow.variable} ${condensed.variable} ${mono.variable}`} suppressHydrationWarning>
       <body className="min-h-screen bg-canvas text-[15px] leading-[23px]">
         <header className="sticky top-0 z-50 border-b border-line bg-canvas/95 backdrop-blur">
           <div className="mx-auto flex h-14 max-w-[1440px] items-center gap-6 px-4 md:px-8 lg:px-12">

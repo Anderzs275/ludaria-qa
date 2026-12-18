@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { Cover } from '@/components/cover'
 import type { Game } from '@/payload-types'
 import { asVisitor, currentUser, formatDate, payloadClient } from '@/lib/payload'
 
@@ -23,6 +24,11 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
         <p className="inline-block rounded-[10px] border border-cyan px-4 py-2 font-mono text-2xl text-cyan" data-testid="news-score">
           Nota: {n.score.toFixed(1)}/10
         </p>
+      )}
+      {n.cover && (
+        <div className="card relative aspect-video overflow-hidden">
+          <Cover cover={n.cover} title={n.title} sizes="(min-width: 768px) 768px, 100vw" described preload />
+        </div>
       )}
       <p className="text-[17px] leading-[26px] text-muted">{n.excerpt}</p>
       <div className="whitespace-pre-line text-[17px] leading-[26px]">{n.body}</div>

@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { Cover } from '@/components/cover'
 import type { Game } from '@/payload-types'
 import { asVisitor, currentUser, formatDate, payloadClient } from '@/lib/payload'
 import { GuideProgress, ProgressPanel, StepCheck } from './progress'
@@ -19,7 +20,7 @@ export default async function GuidePage({
   const payload = await payloadClient()
 
   const guide = (
-    await payload.find({ collection: 'guides', where: { slug: { equals: slug } }, depth: 1, limit: 1, ...asVisitor(user) })
+    await payload.find({ collection: 'guides', where: { slug: { equals: slug } }, depth: 2, limit: 1, ...asVisitor(user) })
   ).docs[0]
   // D-23: borrador, inexistente o juego no publicado → 404
   const game = guide?.game as Game | undefined
@@ -53,6 +54,11 @@ export default async function GuidePage({
       </nav>
 
       <header className="mb-10 space-y-4 border-b border-line pb-8">
+        {game.cover && (
+          <div className="card relative mb-6 h-[180px] overflow-hidden md:h-[260px]">
+            <Cover cover={game.cover} title={game.title} sizes="(min-width: 1440px) 1344px, 100vw" preload />
+          </div>
+        )}
         <div className="flex flex-wrap gap-2">
           <span className="tag !border-cyan !text-cyan">Guía oficial 100%</span>
           <span className="tag">Actualizado: {formatDate(guide.updatedAt)}</span>

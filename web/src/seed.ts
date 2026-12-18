@@ -4,6 +4,7 @@
  */
 import config from '@payload-config'
 import { getPayload } from 'payload'
+import { ensureSeedImages } from './lib/seed-images'
 
 const payload = await getPayload({ config })
 const sys = { overrideAccess: true } as const
@@ -22,10 +23,13 @@ const users = [
 ] as const
 for (const u of users) await payload.create({ collection: 'users', data: { ...u }, ...sys })
 
+// --- imágenes (las que ya existen se reutilizan) ---
+const covers = await ensureSeedImages(payload)
+
 // --- juegos ---
 type Status = 'draft' | 'published'
 const game = async (data: Record<string, unknown>, status: Status = 'published') =>
-  payload.create({ collection: 'games', data: { ...data, _status: status } as any, draft: status === 'draft', ...sys })
+  payload.create({ collection: 'games', data: { cover: covers.games[data.slug as string], ...data, _status: status } as any, draft: status === 'draft', ...sys })
 
 const elden = await game({
   title: 'Elden Ring: Shadow of the Erdtree',
@@ -157,7 +161,7 @@ await guide({ title: 'Hollow Knight: Silksong — guía del 100%', slug: 'hollow
 
 // --- noticias ---
 const news = async (data: Record<string, unknown>, status: Status = 'published') =>
-  payload.create({ collection: 'news', data: { ...data, _status: status } as any, draft: status === 'draft', ...sys })
+  payload.create({ collection: 'news', data: { cover: covers.news[data.slug as string], ...data, _status: status } as any, draft: status === 'draft', ...sys })
 await news({ title: 'Parche 1.14 de Elden Ring añade balizas y corrige la misión de Ymir', slug: 'parche-1-14-elden-ring', category: 'noticia', game: elden.id, excerpt: 'FromSoftware corrige el bug de la Catedral de Manus Metyr.', body: 'El parche 1.14 resuelve los problemas de trigger que impedían conseguir el amuleto primordial.', publishedAt: '2026-12-09T10:00:00.000Z' })
 await news({ title: 'Análisis: Pokémon Leyendas Z-A', slug: 'analisis-pokemon-leyendas-z-a', category: 'analisis', score: 7.5, game: pokemon.id, excerpt: 'Una ciudad viva con combates en tiempo real.', body: 'Leyendas Z-A apuesta por Ciudad Luminalia como único escenario…', publishedAt: '2026-12-08T10:00:00.000Z' })
 await news({ title: 'Guía de trofeos de Silent Hill 2 Remake: todos los coleccionables', slug: 'trofeos-silent-hill-2-remake', category: 'trofeos', excerpt: 'Las 26 fotos fantasma, notas perdidas y los 8 finales.', body: 'Checklist cronológico en dos pasadas limpias.', publishedAt: '2026-12-07T10:00:00.000Z' })

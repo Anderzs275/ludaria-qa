@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import type { Media } from '@/payload-types'
+import { Cover } from '@/components/cover'
 import { asVisitor, currentUser, formatDate, payloadClient } from '@/lib/payload'
 
 export const dynamic = 'force-dynamic'
@@ -19,19 +19,14 @@ export default async function GamePage({ params }: { params: Promise<{ slug: str
   const guides = (
     await payload.find({ collection: 'guides', where: { game: { equals: game.id } }, sort: '-updatedAt', depth: 0, limit: 50, ...opts })
   ).docs
-  const cover = typeof game.cover === 'object' ? (game.cover as Media | null) : null
   const trophies = game.trophies ?? []
 
   return (
     <div className="space-y-12">
       <section className="grid gap-8 md:grid-cols-[200px_1fr]">
-        <div className="card flex aspect-[3/4] items-center justify-center overflow-hidden">
-          {cover?.url ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={cover.url} alt={cover.alt} className="h-full w-full object-cover" />
-          ) : (
-            <span className="font-display text-5xl text-faint">{game.title.slice(0, 2).toUpperCase()}</span>
-          )}
+        <div className="card relative aspect-video overflow-hidden md:aspect-[3/4]">
+          {/* 16:9 recortada a 3:4: la imagen se pinta más ancha que su hueco */}
+          <Cover cover={game.cover} title={game.title} sizes="(min-width: 768px) 480px, 100vw" described preload />
         </div>
         <div className="space-y-4">
           <p className="kicker">{(game.genres ?? []).join(' · ')}</p>
